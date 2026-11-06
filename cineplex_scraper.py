@@ -5,7 +5,7 @@ Output shape (written to cineplex_movies.json):
 {
   "Movie Title": {
     "Scotiabank Theatre Toronto": {"Fri, Oct 9": ["4:00 PM", "7:15 PM"], ...},
-    "Cineplex Cinemas Yonge-Eglinton and VIP": {...}
+    "Cineplex Cinemas Yonge-Dundas and VIP": {...}
   },
   ...
 }
@@ -43,7 +43,7 @@ HOME_URL = "https://www.cineplex.com/"
 
 THEATRES = [
     "Scotiabank Theatre Toronto",
-    "Cineplex Cinemas Yonge-Eglinton and VIP",
+    "Cineplex Cinemas Yonge-Dundas and VIP",
 ]
 
 # International titles containing any of these words are added to the blacklist.

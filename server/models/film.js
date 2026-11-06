@@ -1,0 +1,37 @@
+const { Model, DataTypes, fn, col } = require('sequelize')
+const { sequelize } = require('../util/db')
+
+class Film extends Model {}
+Film.init(
+  {
+    id: {
+      type: DataTypes.INTEGER,
+      primaryKey: true,
+      autoIncrement: true,
+    },
+    title: {
+      type: DataTypes.TEXT,
+      allowNull: false,
+    },
+    director: {
+      type: DataTypes.TEXT,
+    },
+    score: {
+      type: DataTypes.FLOAT,
+    },
+    posterUrl: {
+      type: DataTypes.TEXT,
+    },
+  },
+  {
+    sequelize,
+    underscored: true,
+    timestamps: false,
+    modelName: 'film',
+    indexes: [
+      { name: 'films_title_lower_unique', unique: true, fields: [fn('lower', col('title'))] },
+    ],
+  }
+)
+
+module.exports = Film
