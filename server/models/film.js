@@ -16,6 +16,9 @@ Film.init(
     director: {
       type: DataTypes.TEXT,
     },
+    year: {
+      type: DataTypes.INTEGER,
+    },
     score: {
       type: DataTypes.FLOAT,
     },

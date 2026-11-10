@@ -20,6 +20,10 @@ Theater.init(
     color: {
       type: DataTypes.TEXT,
     },
+    // [latitude, longitude]
+    position: {
+      type: DataTypes.ARRAY(DataTypes.FLOAT),
+    },
   },
   {
     sequelize,
