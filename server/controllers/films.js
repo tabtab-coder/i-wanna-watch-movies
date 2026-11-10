@@ -53,7 +53,7 @@ const tmdb = require('../util/tmdb')
 
 // Looks up a film on TMDB
 router.get('/:id/tmdb', filmFinder, async (req, res) => {
-  const match = await tmdb.searchFilm(req.film.title)
+  const match = await tmdb.searchFilm(req.film.title, req.film.year)
   if (!match) return res.status(404).json({ error: 'no TMDB match' })
   await req.film.update(match)
   res.json(req.film)

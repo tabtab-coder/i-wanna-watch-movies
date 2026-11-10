@@ -1,16 +1,11 @@
-// Loads scraper output into the database.
-// Usage: node seed.js ../cinemas.json ../cineplex_movies.json
-//
-// Each theatre in a file is replaced wholesale: its old listings (and, via
-// CASCADE, their showtimes) are deleted and the fresh scrape is inserted, so
-// running this again after a new scrape is safe.
 const fs = require('fs')
 const { fn, col, where } = require('sequelize')
 
 const { sequelize, connectToDatabase } = require('./util/db')
 const { Theater, Film, Listing, Showtime } = require('./models')
+const { cleanTitle } = require('./util/cleanTitle')
+const { searchFilm } = require('./util/tmdb')
 
-// '7:15PM', '7:15 pm', '7pm' -> '19:15:00'; anything else ('TBA') -> null
 const parseTime = (text) => {
   const match = text.trim().match(/^(\d{1,2})(?::(\d{2}))?\s*([ap])m$/i)
   if (!match) return null
@@ -19,47 +14,71 @@ const parseTime = (text) => {
   return `${String(hours).padStart(2, '0')}:${match[2] || '00'}:00`
 }
 
-// The scrape is organised theatre -> date -> movies, but the database is
-// theatre -> film -> showtimes, so regroup every theatre by film title.
 const groupByFilm = (days) => {
   const films = new Map()
   for (const [date, day] of Object.entries(days)) {
     for (const movie of day.movies) {
-      const key = movie.movie.trim().toLowerCase()
-      if (!films.has(key)) {
-        films.set(key, {
-          title: movie.movie.trim(),
-          director: null,
-          url: movie.url,
-          programmeTypes: new Set(),
-          showtimes: [],
-        })
-      }
-      const film = films.get(key)
-      film.director = film.director || movie.director || null
-      ;(movie.programme_types || []).forEach((type) => film.programmeTypes.add(type))
+      // One listing can be several films ("A + B" double bills)
+      const titles = cleanTitle(movie.movie)
+      for (const { title, year } of titles) {
+        const key = title.toLowerCase()
+        if (!films.has(key)) {
+          films.set(key, {
+            title,
+            year: null,
+            director: null,
+            url: movie.url,
+            programmeTypes: new Set(),
+            showtimes: [],
+          })
+        }
+        const film = films.get(key)
+        film.year = film.year || year
+        // A double bill's director field can't be attributed to either film
+        if (titles.length === 1) film.director = film.director || movie.director || null
+        ;(movie.programme_types || []).forEach((type) => film.programmeTypes.add(type))
 
-      // No listed times still means it's on that day (exhibitions, "TBA")
-      const times = movie.showtimes.length ? movie.showtimes.map(parseTime) : [null]
-      for (const showTime of new Set(times)) {
-        film.showtimes.push({ showDate: date, showTime })
+        const times = movie.showtimes.length ? movie.showtimes.map(parseTime) : [null]
+        for (const showTime of times) {
+          const seen = film.showtimes.some((s) => s.showDate === date && s.showTime === showTime)
+          if (!seen) film.showtimes.push({ showDate: date, showTime })
+        }
       }
     }
   }
   return [...films.values()]
 }
 
-// Films are unique on lower(title), which findOrCreate can't express
-const findOrCreateFilm = async ({ title, director }, transaction) => {
+const findOrCreateFilm = async ({ title, director, year }, transaction) => {
   const film = await Film.findOne({
     where: where(fn('lower', col('title')), title.toLowerCase()),
     transaction,
   })
-  if (!film) return Film.create({ title, director }, { transaction })
-  if (!film.director && director) {
-    await film.update({ director }, { transaction })
-  }
+  if (!film) return Film.create({ title, director, year }, { transaction })
+  const updates = {}
+  if (!film.director && director) updates.director = director
+  if (!film.year && year) updates.year = year
+  if (Object.keys(updates).length) await film.update(updates, { transaction })
   return film
+}
+
+// Runs after the imports, outside their transactions, so a TMDB failure
+// can't roll back a theater's listings.
+const fetchMissingTmdbData = async () => {
+  const films = await Film.findAll({ where: { score: null, posterUrl: null } })
+  let matched = 0
+  for (const film of films) {
+    try {
+      const match = await searchFilm(film.title, film.year)
+      if (match) {
+        await film.update(match)
+        matched += 1
+      }
+    } catch (error) {
+      console.log(`TMDB lookup failed for "${film.title}": ${error.message}`)
+    }
+  }
+  console.log(`TMDB: matched ${matched} of ${films.length} films`)
 }
 
 const importTheater = async (name, days) => {
@@ -103,6 +122,7 @@ const main = async () => {
       await importTheater(name, days)
     }
   }
+  await fetchMissingTmdbData()
   await sequelize.close()
 }
 
