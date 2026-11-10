@@ -1,0 +1,6306 @@
+{
+  "Paradise Theatre": {
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "Primetime",
+          "director": "Lance Oppenheim",
+          "showtimes": [
+            "5:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/primetime/"
+        },
+        {
+          "movie": "Black Swan",
+          "director": "Darren Aronofsky",
+          "showtimes": [
+            "7:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/black-swan/"
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "West End Phoenix: Programme 4",
+          "director": "",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/west-end-phoenix-programme-4/"
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        },
+        {
+          "movie": "Phantom of the Paradise",
+          "director": "Brian De Palma",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/phantom-of-the-paradise-50th-anniversary/"
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "The Lady Vanishes",
+          "director": "Alfred Hitchcock",
+          "showtimes": [
+            "1:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-lady-vanishes/"
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "Gary Topp Double Feature: Nosferatu + The Cabinet of Dr. Caligari feat. Original scores by Nash the Slash!",
+          "director": "",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/programs/gary-topp-double-feature-nosferatu-the-cabinet-of-dr-caligari-feat-original-scores-by-nash-the-slash/"
+        },
+        {
+          "movie": "Community Curation: Bushman",
+          "director": "David Schickele",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bushman/"
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "2:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        },
+        {
+          "movie": "Joe Versus the Volcano",
+          "director": "John Patrick Shanley",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/joe-versus-the-volcano/"
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "Bunny Lake Is Missing",
+          "director": "Otto Preminger",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bunny-lake-is-missing/"
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "Good for Nothing",
+          "director": "Sho Miyake",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/good-for-nothing/"
+        },
+        {
+          "movie": "Bay of Angels",
+          "director": "Jacques Demy",
+          "showtimes": [
+            "8:45 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bay-of-angels/"
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        },
+        {
+          "movie": "Picnic at Hanging Rock",
+          "director": "Peter Weir",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/picnic-at-hanging-rock/"
+        },
+        {
+          "movie": "The Rocky Horror Picture Show",
+          "director": "Jim Sharman",
+          "showtimes": [
+            "9:45 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-rocky-horror-picture-show/"
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "The Big Boss",
+          "director": "Lo Wei",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-big-boss/"
+        },
+        {
+          "movie": "A. Rimbaud",
+          "director": "Patrick Wang",
+          "showtimes": [
+            "5:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/a-rimbaud/"
+        },
+        {
+          "movie": "The Vanishing",
+          "director": "George Sluizer",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-vanishing/"
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "M. Butterfly",
+          "director": "David Cronenberg",
+          "showtimes": [
+            "7:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/m-butterfly/"
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "Primetime",
+          "director": "Lance Oppenheim",
+          "showtimes": [
+            "6:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/primetime/"
+        },
+        {
+          "movie": "Gone Girl",
+          "director": "David Fincher",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/gone-girl/"
+        }
+      ]
+    },
+    "2026-11-25": {
+      "label": "Wed, Nov 25, 2026",
+      "movies": [
+        {
+          "movie": "Zi: Toronto Premiere!",
+          "director": "Kogonada",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/zi-toronto-premiere/"
+        },
+        {
+          "movie": "The Last Waltz: 50th Anniversary!",
+          "director": "Martin Scorsese",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-last-waltz-50th-anniversary/"
+        }
+      ]
+    },
+    "2026-11-26": {
+      "label": "Thu, Nov 26, 2026",
+      "movies": [
+        {
+          "movie": "Bleeding Edge Fest: Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage + ee",
+          "director": "Louise Weard",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-castration-movie-chapter-iii-ii-junior-ghosts-premorphic-drift-a-fragmentary-passage/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Crocodile Dose + Ends Meat",
+          "director": "Jason Waters",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-crocodile-dose/"
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Bleeding Edge Fest: The Water Is Always Warm + Birdie",
+          "director": "Morgan Krantz",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-the-water-is-always-warm/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Fellas + The Making of the Pee Pee Poo Poo Man",
+          "director": "Matthew Danger Lippman",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-fellas-the-making-of-the-pee-pee-poo-poo-man/"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "Double Feature: Fugs Film + Nova ’78",
+          "director": "",
+          "showtimes": [
+            "1:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/programs/double-feature-fugs-film-nova-78/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Fast + The Two Year Rule",
+          "director": "Rob Tregenza",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-fast/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Pocket Mirror",
+          "director": "Adrian Murray",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/pocket-mirror/"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "A. Rimbaud",
+          "director": "Patrick Wang",
+          "showtimes": [
+            "5:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/a-rimbaud/"
+        },
+        {
+          "movie": "Double Feature: Notorious + To Catch a Thief",
+          "director": "",
+          "showtimes": [
+            "1:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/programs/double-feature-notorious-to-catch-a-thief/"
+        },
+        {
+          "movie": "Burning",
+          "director": "Lee Chang-dong",
+          "showtimes": [
+            "9:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/burning/"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "label": "Mon, Nov 30, 2026",
+      "movies": [
+        {
+          "movie": "Zi: Toronto Premiere!",
+          "director": "Kogonada",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/zi-toronto-premiere/"
+        },
+        {
+          "movie": "L’Avventura",
+          "director": "Michelangelo Antonioni",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/lavventura/"
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-05": {
+      "label": "Sat, Dec 5, 2026",
+      "movies": [
+        {
+          "movie": "The Passions of Carol",
+          "director": "Shaun Costello",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-passions-of-carol/"
+        }
+      ]
+    },
+    "2026-12-06": {
+      "label": "Sun, Dec 6, 2026",
+      "movies": [
+        {
+          "movie": "A. Rimbaud",
+          "director": "Patrick Wang",
+          "showtimes": [
+            "8:45 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/a-rimbaud/"
+        },
+        {
+          "movie": "Pandora’s Box: 4K Restoration!",
+          "director": "G.W. Pabst",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/pandoras-box-4k-restoration/"
+        },
+        {
+          "movie": "If I Go Will They Miss Me",
+          "director": "Walter Thompson-Hernández",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/if-i-go-will-they-miss-me/"
+        }
+      ]
+    },
+    "2026-12-08": {
+      "label": "Tue, Dec 8, 2026",
+      "movies": [
+        {
+          "movie": "The Age of Innocence",
+          "director": "Martin Scorsese",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-age-of-innocence/"
+        }
+      ]
+    },
+    "2026-12-10": {
+      "label": "Thu, Dec 10, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "label": "Fri, Dec 11, 2026",
+      "movies": [
+        {
+          "movie": "The Best Little Whorehouse in Texas",
+          "director": "Colin Higgins",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-best-little-whorehouse-in-texas/"
+        }
+      ]
+    },
+    "2026-12-12": {
+      "label": "Sat, Dec 12, 2026",
+      "movies": [
+        {
+          "movie": "Dan Docimo LIVE!",
+          "director": "",
+          "showtimes": [
+            "7:00 pm",
+            "9:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/dan-docimo-live/"
+        }
+      ]
+    },
+    "2026-12-17": {
+      "label": "Thu, Dec 17, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-23": {
+      "label": "Wed, Dec 23, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-28": {
+      "label": "Mon, Dec 28, 2026",
+      "movies": [
+        {
+          "movie": "Gate II",
+          "director": "Tibor Takács",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/gate-ii/"
+        }
+      ]
+    },
+    "2026-12-30": {
+      "label": "Wed, Dec 30, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2027-01-16": {
+      "label": "Sat, Jan 16, 2027",
+      "movies": [
+        {
+          "movie": "Jenny Tian: Ripe",
+          "director": "",
+          "showtimes": [
+            "7:00 pm",
+            "9:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/jenny-tian-ripe/"
+        }
+      ]
+    },
+    "2027-01-17": {
+      "label": "Sun, Jan 17, 2027",
+      "movies": [
+        {
+          "movie": "Sleepaway Camp: The Midnight Mass Experience",
+          "director": "",
+          "showtimes": [
+            "7:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/sleepaway-camp-the-midnight-mass-experience/"
+        }
+      ]
+    }
+  },
+  "Scotiabank Theatre Toronto": {
+    "2026-11-09": {
+      "label": "Mon, Nov 9, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-10": {
+      "label": "Tue, Nov 10, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:40PM",
+            "4:00PM",
+            "6:50PM",
+            "7:10PM",
+            "10:00PM",
+            "10:15PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "Ramayana (English Dubbed)",
+          "director": null,
+          "showtimes": [
+            "1:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/ramayana-english-dubbed?ic=cpx-hp_moviegrid-2",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "1:00PM",
+            "3:50PM",
+            "6:45PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "2:10PM",
+            "6:00PM",
+            "6:30PM",
+            "8:45PM",
+            "9:50PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "3:10PM",
+            "3:40PM",
+            "6:20PM",
+            "6:50PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "7:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "Ramayana (English Dubbed)",
+          "director": null,
+          "showtimes": [
+            "1:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/ramayana-english-dubbed?ic=cpx-hp_moviegrid-2",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "1:00PM",
+            "3:50PM",
+            "6:45PM",
+            "9:35PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "2:10PM",
+            "2:40PM",
+            "6:00PM",
+            "6:30PM",
+            "8:45PM",
+            "9:50PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:30PM",
+            "3:40PM",
+            "6:20PM",
+            "6:50PM",
+            "9:30PM",
+            "10:05PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "3:30PM",
+            "4:30PM",
+            "6:30PM",
+            "7:25PM",
+            "9:30PM",
+            "10:20PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "Ramayana (English Dubbed)",
+          "director": null,
+          "showtimes": [
+            "1:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/ramayana-english-dubbed?ic=cpx-hp_moviegrid-2",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "1:40PM",
+            "4:15PM",
+            "6:40PM",
+            "9:40PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "12:45PM",
+            "2:10PM",
+            "6:00PM",
+            "9:50PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "3:35PM",
+            "6:50PM",
+            "9:55PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "3:20PM",
+            "6:10PM",
+            "9:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "4:40PM",
+            "8:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "12:20PM",
+            "3:35PM",
+            "6:50PM",
+            "9:55PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "3:20PM",
+            "6:10PM",
+            "9:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "1:00PM",
+            "4:50PM",
+            "8:40PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "12:00PM",
+            "3:15PM",
+            "6:40PM",
+            "9:45PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "2:00PM",
+            "5:05PM",
+            "6:15PM",
+            "9:25PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "9:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "4:10PM",
+            "7:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "4:45PM",
+            "7:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "6:15PM",
+            "9:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "3:50PM",
+            "4:30PM",
+            "6:30PM",
+            "9:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "9:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "4:20PM",
+            "7:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "4:50PM",
+            "6:40PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "Godzilla Minus Zero (Japanese w/e.s.t.)",
+          "director": null,
+          "showtimes": [
+            "3:45PM",
+            "6:45PM",
+            "9:50PM"
+          ],
+          "url": "https://www.cineplex.com/movie/godzilla-minus-zero-japanese-west?ic=cpx-hp_moviegrid-1",
+          "programme_types": []
+        },
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:05PM",
+            "3:25PM",
+            "4:10PM",
+            "6:20PM",
+            "7:10PM",
+            "9:30PM",
+            "10:15PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": null,
+          "showtimes": [
+            "4:15PM",
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-cat-in-the-hat?ic=cpx-hp_moviegrid-3",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "3:00PM",
+            "6:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": null,
+          "showtimes": [
+            "9:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/you-can-see-everything?ic=cpx-hp_moviegrid-4",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:10PM",
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "11:30AM",
+            "3:10PM",
+            "6:50PM",
+            "10:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:10PM",
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "11:30AM",
+            "3:10PM",
+            "6:50PM",
+            "10:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:10PM",
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "11:00AM",
+            "2:40PM",
+            "6:20PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "4:00PM",
+            "7:40PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "3:00PM",
+            "6:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    }
+  },
+  "Cineplex Cinemas Yonge-Dundas and VIP": {
+    "2026-11-10": {
+      "label": "Tue, Nov 10, 2026",
+      "movies": [
+        {
+          "movie": "Ramayana (English Dubbed)",
+          "director": null,
+          "showtimes": [
+            "1:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/ramayana-english-dubbed?ic=cpx-hp_moviegrid-2",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "7:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "Ramayana (English Dubbed)",
+          "director": null,
+          "showtimes": [
+            "1:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/ramayana-english-dubbed?ic=cpx-hp_moviegrid-2",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "3:30PM",
+            "4:30PM",
+            "6:30PM",
+            "7:25PM",
+            "9:30PM",
+            "10:20PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "Ramayana (English Dubbed)",
+          "director": null,
+          "showtimes": [
+            "1:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/ramayana-english-dubbed?ic=cpx-hp_moviegrid-2",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:00PM",
+            "3:30PM",
+            "4:00PM",
+            "6:30PM",
+            "7:00PM",
+            "9:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "1:05PM",
+            "3:25PM",
+            "4:10PM",
+            "6:20PM",
+            "7:10PM",
+            "9:30PM",
+            "10:15PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "3:00PM",
+            "6:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:10PM",
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "11:30AM",
+            "3:10PM",
+            "6:50PM",
+            "10:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:10PM",
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "11:30AM",
+            "3:10PM",
+            "6:50PM",
+            "10:30PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:10PM",
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "11:00AM",
+            "2:40PM",
+            "6:20PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "12:30PM",
+            "4:00PM",
+            "7:40PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "I Play Rocky",
+          "director": null,
+          "showtimes": [
+            "12:40PM",
+            "3:20PM",
+            "3:50PM",
+            "6:30PM",
+            "7:00PM",
+            "9:40PM",
+            "10:10PM"
+          ],
+          "url": "https://www.cineplex.com/movie/i-play-rocky?ic=cpx-hp_moviegrid-27",
+          "programme_types": []
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "director": null,
+          "showtimes": [
+            "3:00PM",
+            "6:30PM",
+            "10:00PM"
+          ],
+          "url": "https://www.cineplex.com/movie/the-hunger-games-sunrise-on-the-reaping?ic=cpx-hp_moviegrid-8",
+          "programme_types": []
+        }
+      ]
+    }
+  },
+  "Hot Docs Ted Rogers Cinema": {
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "Menopause: Coming in Hot (2025)",
+          "director": "Kate Green",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658875~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/12/2026&"
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "Il Paese: The Village (2026)",
+          "director": "Shelley Tepperman",
+          "showtimes": [
+            "6:45 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658876~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/13/2026&"
+        },
+        {
+          "movie": "Eraserhead (1977)",
+          "director": "David Lynch",
+          "showtimes": [
+            "9:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661658~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/13/2026&"
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "Run Terry Run (2025)",
+          "director": "Sean Menard",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650668~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/14/2026&"
+        },
+        {
+          "movie": "Musk (2026)",
+          "director": "Alex Gibney",
+          "showtimes": [
+            "4:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/14/2026&"
+        },
+        {
+          "movie": "Gimme Shelter (1970)",
+          "director": "Albert Maysles, David Maysles, Charlotte Zwerin",
+          "showtimes": [
+            "8:45 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658867~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/14/2026&"
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "Fly Away Home - 30th Anniversary (1996)",
+          "director": "Carroll Ballard",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658865~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/15/2026&"
+        },
+        {
+          "movie": "Waterwalker - 4K Restoration with Rebecca Mason (1984)",
+          "director": "Bill Mason",
+          "showtimes": [
+            "4:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644522~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/15/2026&"
+        },
+        {
+          "movie": "NAZA (2026)",
+          "director": "Yuval Abraham, Rachel Szor",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658890~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/15/2026&"
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "Toronto Animal Services Presents: DogVideoFest",
+          "director": "",
+          "showtimes": [
+            "7:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666115~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/18/2026&"
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "The History of Concrete (2026)",
+          "director": "John Wilson",
+          "showtimes": [
+            "6:45 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644536~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/20/2026&"
+        },
+        {
+          "movie": "Wattstax (1973)",
+          "director": "Mel Stuart",
+          "showtimes": [
+            "9:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/20/2026&"
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "Curious Minds // The Odyssey",
+          "director": "",
+          "showtimes": [
+            "1:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661666~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+        },
+        {
+          "movie": "The Mad Dog of Europe (2026)",
+          "director": "Rubika Shah",
+          "showtimes": [
+            "4:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+        },
+        {
+          "movie": "EPiC: Elvis Presley in Concert (2025)",
+          "director": "Baz Luhrmann",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=594569~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "NAZA (2026)",
+          "director": "Yuval Abraham, Rachel Szor",
+          "showtimes": [
+            "6:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658890~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/15/2026&"
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Everest: The Other Side (2026)",
+          "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
+          "showtimes": [
+            "6:45 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/27/2026&"
+        },
+        {
+          "movie": "Enter the Dragon (1973)",
+          "director": "Robert Clouse",
+          "showtimes": [
+            "9:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661657~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/27/2026&"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "You Can See Everything (2026)",
+          "director": "Nathan Fielder, Lance Oppenheim",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658881~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+        },
+        {
+          "movie": "Salesman - with Brett Story (1969)",
+          "director": "Albert Maysles, David Maysles, Charlotte Zwerin",
+          "showtimes": [
+            "4:45 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658872~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+        },
+        {
+          "movie": "The Gymnasts of Fisherman Colony (2026)",
+          "director": "Habiba Nosheen",
+          "showtimes": [
+            "7:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658891~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "Touch of Evil (1958)",
+          "director": "Orson Welles",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661662~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+        },
+        {
+          "movie": "14th (2026)",
+          "director": "Ava DuVernay",
+          "showtimes": [
+            "3:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658874~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+        },
+        {
+          "movie": "Manufactured Landscapes - 20th Anniversary with Edward Burtynsky and Jennifer Baichwal (2006)",
+          "director": "Jennifer Baichwal",
+          "showtimes": [
+            "6:30 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658887~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+        }
+      ]
+    },
+    "2026-12-01": {
+      "label": "Tue, Dec 1, 2026",
+      "movies": [
+        {
+          "movie": "Lindsay Owens on Gouged",
+          "director": "",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666206~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/1/2026&"
+        }
+      ]
+    },
+    "2026-12-02": {
+      "label": "Wed, Dec 2, 2026",
+      "movies": [
+        {
+          "movie": "Doc Soup: Yo (Love is a Rebellious Bird) (2026)",
+          "director": "Anna Fitch, Banker White",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=641946~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/2/2026&"
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "Doc Soup: Yo (Love is a Rebellious Bird) (2026)",
+          "director": "Anna Fitch, Banker White",
+          "showtimes": [
+            "10:30 AM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=641946~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/2/2026&"
+        }
+      ]
+    },
+    "2026-12-05": {
+      "label": "Sat, Dec 5, 2026",
+      "movies": [
+        {
+          "movie": "Everest: The Other Side (2026)",
+          "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/27/2026&"
+        },
+        {
+          "movie": "You Can See Everything (2026)",
+          "director": "Nathan Fielder, Lance Oppenheim",
+          "showtimes": [
+            "7:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658881~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+        },
+        {
+          "movie": "14th (2026)",
+          "director": "Ava DuVernay",
+          "showtimes": [
+            "4:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658874~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+        }
+      ]
+    },
+    "2026-12-06": {
+      "label": "Sun, Dec 6, 2026",
+      "movies": [
+        {
+          "movie": "My Undesirable Friends Part II – Exile with recorded intro by Meryl Streep (2026)",
+          "director": "Julia Loktev, Anna Nemzer",
+          "showtimes": [
+            "12:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=665564~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/6/2026&"
+        },
+        {
+          "movie": "News From Home - 50th Anniverary (1976)",
+          "director": "Chantal Akerman",
+          "showtimes": [
+            "7:15 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=665982~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/6/2026&"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "label": "Fri, Dec 11, 2026",
+      "movies": [
+        {
+          "movie": "You Had to Be There: How the Toronto Godspell Ignited the Comedy Revolution... (2025)",
+          "director": "Nick Davis",
+          "showtimes": [
+            "6:45 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650672~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/11/2026&"
+        }
+      ]
+    },
+    "2026-12-13": {
+      "label": "Sun, Dec 13, 2026",
+      "movies": [
+        {
+          "movie": "The Tower That Built a City (2026)",
+          "director": "Mark Myers",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644520~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/13/2026&"
+        }
+      ]
+    },
+    "2026-12-27": {
+      "label": "Sun, Dec 27, 2026",
+      "movies": [
+        {
+          "movie": "The Mad Dog of Europe (2026)",
+          "director": "Rubika Shah",
+          "showtimes": [
+            "1:00 PM"
+          ],
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+        }
+      ]
+    }
+  },
+  "TIFF Bell Lightbox": {
+    "2026-11-10": {
+      "label": "Tue, Nov 10, 2026",
+      "movies": [
+        {
+          "movie": "Accessibility in Action: Behind the Scenes of Being Heumann",
+          "director": "",
+          "showtimes": [
+            "5:00PM"
+          ],
+          "url": "https://tiff.net/events/accessibility-in-action-behind-the-scenes-of-being-heumann",
+          "programme_types": [
+            "Special Programming"
+          ]
+        },
+        {
+          "movie": "Fatherland",
+          "director": "Pawel Pawlikowski",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/fatherland",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Fjord",
+          "director": "Cristian Mungiu",
+          "showtimes": [
+            "8:15PM"
+          ],
+          "url": "https://tiff.net/events/fjord",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "La Bola Negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "7:30PM"
+          ],
+          "url": "https://tiff.net/events/la-bola-negra",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Setting the Scene Exhibition",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/setting-the-scene-exhibition-open-hours",
+          "programme_types": [
+            "Special Programming"
+          ]
+        },
+        {
+          "movie": "Smash & Grab: The Rebel Lens of Mike Jones with Justin Simms",
+          "director": "",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/smash-grab-the-rebel-lens-of-mike-jones-preceded-by-congratulations",
+          "programme_types": [
+            "TIFF Cinematheque / See The North"
+          ]
+        },
+        {
+          "movie": "Your Mother Your Mother Your Mother",
+          "director": "Bassam Tariq",
+          "showtimes": [
+            "9:30PM"
+          ],
+          "url": "https://tiff.net/events/your-mother-your-mother-your-mother",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "Advance Screening: Tomson Highway: Permanent Astonishment",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/advance-screening-tomson-highway-permanent-astonishment",
+          "programme_types": [
+            "Special Programming"
+          ]
+        },
+        {
+          "movie": "Fatherland",
+          "director": "Pawel Pawlikowski",
+          "showtimes": [
+            "4:30PM",
+            "7:00PM",
+            "9:00PM"
+          ],
+          "url": "https://tiff.net/events/fatherland",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Fjord",
+          "director": "Cristian Mungiu",
+          "showtimes": [
+            "4:15PM",
+            "9:15PM"
+          ],
+          "url": "https://tiff.net/events/fjord",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "La Bola Negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "3:45PM",
+            "7:30PM"
+          ],
+          "url": "https://tiff.net/events/la-bola-negra",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Setting the Scene Exhibition",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/setting-the-scene-exhibition-open-hours",
+          "programme_types": [
+            "Special Programming"
+          ]
+        },
+        {
+          "movie": "THEATER and its doubles",
+          "director": "",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/theater-and-its-doubles",
+          "programme_types": [
+            "TIFF Cinematheque / TIFF Wavelengths Presents"
+          ]
+        },
+        {
+          "movie": "Your Mother Your Mother Your Mother",
+          "director": "Bassam Tariq",
+          "showtimes": [
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/your-mother-your-mother-your-mother",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "Fatherland",
+          "director": "Pawel Pawlikowski",
+          "showtimes": [
+            "3:45PM",
+            "7:30PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/fatherland",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Fjord",
+          "director": "Cristian Mungiu",
+          "showtimes": [
+            "4:15PM",
+            "9:00PM"
+          ],
+          "url": "https://tiff.net/events/fjord",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Hearing (Thinh Giac)",
+          "director": "",
+          "showtimes": [
+            "7:45PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/hearing/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "La Bola Negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "4:00PM",
+            "7:45PM"
+          ],
+          "url": "https://tiff.net/events/la-bola-negra",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Memory",
+          "director": "Vladlena Sandu",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/memory",
+          "programme_types": [
+            "TIFF Cinematheque / MDFF Selects"
+          ]
+        },
+        {
+          "movie": "Parts & Labour (Shorts)",
+          "director": "",
+          "showtimes": [
+            "5:30PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/parts-and-labour/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Your Mother Your Mother Your Mother",
+          "director": "Bassam Tariq",
+          "showtimes": [
+            "3:50PM",
+            "6:40PM",
+            "9:15PM"
+          ],
+          "url": "https://tiff.net/events/your-mother-your-mother-your-mother",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "10s Across The Borders",
+          "director": "",
+          "showtimes": [
+            "8:15PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/10s-across-the-borders/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Alphabet Soup (Shorts)",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/alphabet-soup/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "11:30AM",
+            "2:15PM",
+            "8:20PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Sorry, Wrong Number",
+          "director": "Anatole Litvack",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/sorry-wrong-number",
+          "programme_types": [
+            "TIFF Cinematheque / Secret Beyond the Door: The Women Who Wrote Noir"
+          ]
+        },
+        {
+          "movie": "The Banquet",
+          "director": "",
+          "showtimes": [
+            "5:15PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/the-banquet/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "What Blooms, What Lingers (Shorts)",
+          "director": "",
+          "showtimes": [
+            "8:45PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/what-blooms-what-lingers/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "Advanced Lessons in Second Guessing (Shorts)",
+          "director": "",
+          "showtimes": [
+            "2:45PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/advanced-lessons-in-second-guessing/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Brunch With A Depressed Zombie",
+          "director": "",
+          "showtimes": [
+            "12:15PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/brunch-with-a-depressed-zombie/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "12:10PM",
+            "3:35PM",
+            "7:00PM",
+            "10:00PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Club",
+          "director": "",
+          "showtimes": [
+            "10:00AM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/film-club/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Muyi",
+          "director": "",
+          "showtimes": [
+            "10:00AM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/muyi/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "No Good Men",
+          "director": "",
+          "showtimes": [
+            "8:45PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/no-good-men/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Pinball",
+          "director": "",
+          "showtimes": [
+            "5:15PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/pinball/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Spoiled, Rotten, Sour (Shorts)",
+          "director": "",
+          "showtimes": [
+            "8:00PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/spoiled-rotten-sour/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Strong Son",
+          "director": "",
+          "showtimes": [
+            "3:30PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/strong-son/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "The Big Sleep",
+          "director": "Howard Hawks",
+          "showtimes": [
+            "1:00PM"
+          ],
+          "url": "https://tiff.net/events/the-big-sleep",
+          "programme_types": [
+            "TIFF Cinematheque / Secret Beyond the Door: The Women Who Wrote Noir"
+          ]
+        },
+        {
+          "movie": "The Bryce Lee Story",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/the-bryce-lee-story/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "Views From The Pier: Taiwan Shorts",
+          "director": "",
+          "showtimes": [
+            "12:00PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/views-from-the-pier/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "1:45PM",
+            "4:30PM",
+            "7:30PM",
+            "9:15PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "International Cinema Cafe",
+          "director": "",
+          "showtimes": [
+            "10:30AM"
+          ],
+          "url": "https://tiff.net/events/international-cinema-cafe",
+          "programme_types": [
+            "Subscription Series"
+          ]
+        },
+        {
+          "movie": "Sudden Fear",
+          "director": "David Miller",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/sudden-fear",
+          "programme_types": [
+            "TIFF Cinematheque / Secret Beyond the Door: The Women Who Wrote Noir"
+          ]
+        },
+        {
+          "movie": "Sunburn (Centrepiece Gala)",
+          "director": "",
+          "showtimes": [
+            "7:00PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/sunburn/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "The Gymnasts of Fisherman Colony",
+          "director": "",
+          "showtimes": [
+            "4:15PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/the-gymnasts-of-fisherman-colony/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        },
+        {
+          "movie": "The Unsuspected",
+          "director": "Michael Curtiz",
+          "showtimes": [
+            "3:00PM"
+          ],
+          "url": "https://tiff.net/events/the-unsuspected",
+          "programme_types": [
+            "TIFF Cinematheque / Secret Beyond the Door: The Women Who Wrote Noir"
+          ]
+        },
+        {
+          "movie": "Unsung Voices 15 (Shorts)",
+          "director": "",
+          "showtimes": [
+            "1:00PM"
+          ],
+          "url": "https://www.reelasian.com/festival-events/unsung-voices-15/",
+          "programme_types": [
+            "Partner Festival – Reel Asian Film Festival"
+          ]
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "7:30PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Secret Movie Club",
+          "director": "",
+          "showtimes": [
+            "7:00PM"
+          ],
+          "url": "https://tiff.net/events/secret-movie-club",
+          "programme_types": [
+            "Subscription Series"
+          ]
+        },
+        {
+          "movie": "Small, Slow but Steady with Sho Miyake",
+          "director": "",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/small-slow-but-steady-with-sho-miyake",
+          "programme_types": [
+            "TIFF Cinematheque / TIFF Cinematheque Special Screenings"
+          ]
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "4:15PM",
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Messy Legends with Kelly Kay Hurcomb and James Watts",
+          "director": "Kelly Kay Hurcomb, James Watts",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/messy-legends",
+          "programme_types": [
+            "TIFF Cinematheque / TIFF Next Wave Presents"
+          ]
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "4:15PM",
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "The King and the Mockingbird with recorded intro by Masaaki Yuasa",
+          "director": "",
+          "showtimes": [
+            "7:30PM"
+          ],
+          "url": "https://tiff.net/events/the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "AKIRA",
+          "director": "Katsuhiro Ôtomo",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/akira",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        },
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "1:00PM",
+            "4:00PM",
+            "6:45PM",
+            "9:30PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Paper Tiger",
+          "director": "James Gray",
+          "showtimes": [
+            "12:30PM",
+            "3:15PM",
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/paper-tiger",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "1:00PM",
+            "3:45PM",
+            "7:15PM",
+            "10:00PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Lupin the 3rd: The Castle of Cagliostro",
+          "director": "Hayao Miyazaki",
+          "showtimes": [
+            "4:30PM"
+          ],
+          "url": "https://tiff.net/events/lupin-iii-the-castle-of-cagliostro",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        },
+        {
+          "movie": "Paper Tiger",
+          "director": "James Gray",
+          "showtimes": [
+            "1:15PM",
+            "4:00PM",
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/paper-tiger",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Pinocchio",
+          "director": "Norman Ferguson, T. Hee , Wilfred Jackson , Hamilton Luske , Bill Roberts , Ben Sharpsteen , Jack Kinney",
+          "showtimes": [
+            "2:00PM"
+          ],
+          "url": "https://tiff.net/events/pinocchio",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "1:15PM",
+            "4:00PM",
+            "6:45PM",
+            "9:30PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Night on the Galactic Railroad with recorded intro by Masaaki Yuasa",
+          "director": "",
+          "showtimes": [
+            "2:00PM"
+          ],
+          "url": "https://tiff.net/events/night-on-the-galactic-railroad-with-recorded-intro-by-masaaki-yuasa",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        },
+        {
+          "movie": "Paper Tiger",
+          "director": "James Gray",
+          "showtimes": [
+            "12:00PM",
+            "2:45PM",
+            "7:30PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/paper-tiger",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "The Girl Who Leapt Through Time",
+          "director": "Mamoru Hosoda",
+          "showtimes": [
+            "5:00PM"
+          ],
+          "url": "https://tiff.net/events/the-girl-who-leapt-through-time",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "AKIRA",
+          "director": "Katsuhiro Ôtomo",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/akira",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        },
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "6:45PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Paper Tiger",
+          "director": "James Gray",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/paper-tiger",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-11-25": {
+      "label": "Wed, Nov 25, 2026",
+      "movies": [
+        {
+          "movie": "Boxcutter with Vibe Arts",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/boxcutter-with-vibe-arts",
+          "programme_types": [
+            "Special Programming"
+          ]
+        },
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "5:00PM",
+            "7:45PM",
+            "9:00PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Paper Tiger",
+          "director": "James Gray",
+          "showtimes": [
+            "4:30PM",
+            "7:15PM"
+          ],
+          "url": "https://tiff.net/events/paper-tiger",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "The Triplets of Belleville with recorded intro by Masaaki Yuasa",
+          "director": "",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        }
+      ]
+    },
+    "2026-11-26": {
+      "label": "Thu, Nov 26, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "Jordan Firstman",
+          "showtimes": [
+            "4:00PM",
+            "6:45PM",
+            "9:30PM"
+          ],
+          "url": "https://tiff.net/events/club-kid",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Fantastic Planet with Mark Jones",
+          "director": "",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": "https://tiff.net/events/fantastic-planet-with-mark-jones",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Going Global: Inside Canadian Series' Success on the World Stage",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/going-global-inside-canadian-series-success-on-the-world-stage",
+          "programme_types": [
+            "Special Programming"
+          ]
+        },
+        {
+          "movie": "Paper Tiger",
+          "director": "James Gray",
+          "showtimes": [
+            "4:15PM",
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": "https://tiff.net/events/paper-tiger",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "In Conversation With... Masaaki Yuasa",
+          "director": "",
+          "showtimes": [
+            "2:00PM"
+          ],
+          "url": "https://tiff.net/events/in-conversation-with-masaaki-yuasa",
+          "programme_types": [
+            "TIFF Cinematheque / Drawn Universes: Visions in Animation"
+          ]
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "Advance Screening: Priyanka! What's My Name?",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/advance-screening-priyanka-what-s-my-name",
+          "programme_types": [
+            "Special Programming"
+          ]
+        }
+      ]
+    },
+    "2026-12-01": {
+      "label": "Tue, Dec 1, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-02": {
+      "label": "Wed, Dec 2, 2026",
+      "movies": [
+        {
+          "movie": "Cameron Winter at Carnegie Hall",
+          "director": "Paul Thomas Anderson",
+          "showtimes": [
+            "6:45PM",
+            "9:00PM"
+          ],
+          "url": "https://tiff.net/events/cameron-winter-at-carnegie-hall",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "Cameron Winter at Carnegie Hall",
+          "director": "Paul Thomas Anderson",
+          "showtimes": [
+            "7:00PM",
+            "9:15PM"
+          ],
+          "url": "https://tiff.net/events/cameron-winter-at-carnegie-hall",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-04": {
+      "label": "Fri, Dec 4, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Ray Gunn",
+          "director": "Brad Bird",
+          "showtimes": [
+            "7:30PM"
+          ],
+          "url": "https://tiff.net/events/ray-gunn",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-12-05": {
+      "label": "Sat, Dec 5, 2026",
+      "movies": [
+        {
+          "movie": "Cameron Winter at Carnegie Hall",
+          "director": "Paul Thomas Anderson",
+          "showtimes": [
+            "1:30PM",
+            "7:00PM",
+            "9:15PM"
+          ],
+          "url": "https://tiff.net/events/cameron-winter-at-carnegie-hall",
+          "programme_types": [
+            "New Releases"
+          ]
+        },
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Ray Gunn",
+          "director": "Brad Bird",
+          "showtimes": [
+            "3:30PM"
+          ],
+          "url": "https://tiff.net/events/ray-gunn",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-12-06": {
+      "label": "Sun, Dec 6, 2026",
+      "movies": [
+        {
+          "movie": "Ray Gunn",
+          "director": "Brad Bird",
+          "showtimes": [
+            "7:30PM"
+          ],
+          "url": "https://tiff.net/events/ray-gunn",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-12-08": {
+      "label": "Tue, Dec 8, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Ray Gunn",
+          "director": "Brad Bird",
+          "showtimes": [
+            "7:00PM"
+          ],
+          "url": "https://tiff.net/events/ray-gunn",
+          "programme_types": [
+            "New Releases"
+          ]
+        }
+      ]
+    },
+    "2026-12-09": {
+      "label": "Wed, Dec 9, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-10": {
+      "label": "Thu, Dec 10, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-11": {
+      "label": "Fri, Dec 11, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-12": {
+      "label": "Sat, Dec 12, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Sing Along: The Sound of Music",
+          "director": "",
+          "showtimes": [
+            "1:00PM"
+          ],
+          "url": "https://tiff.net/events/sing-along-the-sound-of-music",
+          "programme_types": [
+            "Special Programming"
+          ]
+        }
+      ]
+    },
+    "2026-12-13": {
+      "label": "Sun, Dec 13, 2026",
+      "movies": [
+        {
+          "movie": "International Cinema Cafe",
+          "director": "",
+          "showtimes": [
+            "10:30AM"
+          ],
+          "url": "https://tiff.net/events/international-cinema-cafe",
+          "programme_types": [
+            "Subscription Series"
+          ]
+        }
+      ]
+    },
+    "2026-12-15": {
+      "label": "Tue, Dec 15, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Secret Movie Club",
+          "director": "",
+          "showtimes": [
+            "7:00PM"
+          ],
+          "url": "https://tiff.net/events/secret-movie-club",
+          "programme_types": [
+            "Subscription Series"
+          ]
+        }
+      ]
+    },
+    "2026-12-16": {
+      "label": "Wed, Dec 16, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-17": {
+      "label": "Thu, Dec 17, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Sing Along: The Sound of Music",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": "https://tiff.net/events/sing-along-the-sound-of-music",
+          "programme_types": [
+            "Special Programming"
+          ]
+        }
+      ]
+    },
+    "2026-12-18": {
+      "label": "Fri, Dec 18, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2026-12-19": {
+      "label": "Sat, Dec 19, 2026",
+      "movies": [
+        {
+          "movie": "Film Reference Library Public Hours",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/film-reference-library-public-hours",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        },
+        {
+          "movie": "Sing Along: The Greatest Showman",
+          "director": "",
+          "showtimes": [
+            "1:00PM"
+          ],
+          "url": "https://tiff.net/events/sing-along-the-greatest-showman",
+          "programme_types": [
+            "Special Programming"
+          ]
+        }
+      ]
+    },
+    "2027-01-05": {
+      "label": "Tue, Jan 5, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-06": {
+      "label": "Wed, Jan 6, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-07": {
+      "label": "Thu, Jan 7, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-08": {
+      "label": "Fri, Jan 8, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-09": {
+      "label": "Sat, Jan 9, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-12": {
+      "label": "Tue, Jan 12, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-13": {
+      "label": "Wed, Jan 13, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-14": {
+      "label": "Thu, Jan 14, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-15": {
+      "label": "Fri, Jan 15, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-16": {
+      "label": "Sat, Jan 16, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-17": {
+      "label": "Sun, Jan 17, 2027",
+      "movies": [
+        {
+          "movie": "International Cinema Cafe",
+          "director": "",
+          "showtimes": [
+            "10:30AM"
+          ],
+          "url": "https://tiff.net/events/international-cinema-cafe",
+          "programme_types": [
+            "Subscription Series"
+          ]
+        }
+      ]
+    },
+    "2027-01-19": {
+      "label": "Tue, Jan 19, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-20": {
+      "label": "Wed, Jan 20, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-21": {
+      "label": "Thu, Jan 21, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-22": {
+      "label": "Fri, Jan 22, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-23": {
+      "label": "Sat, Jan 23, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-26": {
+      "label": "Tue, Jan 26, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-27": {
+      "label": "Wed, Jan 27, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-28": {
+      "label": "Thu, Jan 28, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-29": {
+      "label": "Fri, Jan 29, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-01-30": {
+      "label": "Sat, Jan 30, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-02-02": {
+      "label": "Tue, Feb 2, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-02-03": {
+      "label": "Wed, Feb 3, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-02-04": {
+      "label": "Thu, Feb 4, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-02-05": {
+      "label": "Fri, Feb 5, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-02-06": {
+      "label": "Sat, Feb 6, 2027",
+      "movies": [
+        {
+          "movie": "Frames of Reference Exhibit",
+          "director": "",
+          "showtimes": [],
+          "url": "https://tiff.net/events/frames-of-reference-exhibit",
+          "programme_types": [
+            "TIFF Lightbox"
+          ]
+        }
+      ]
+    },
+    "2027-02-07": {
+      "label": "Sun, Feb 7, 2027",
+      "movies": [
+        {
+          "movie": "International Cinema Cafe",
+          "director": "",
+          "showtimes": [
+            "10:30AM"
+          ],
+          "url": "https://tiff.net/events/international-cinema-cafe",
+          "programme_types": [
+            "Subscription Series"
+          ]
+        }
+      ]
+    }
+  },
+  "Imagine Cinemas Carlton": {
+    "2026-11-10": {
+      "label": "Tue, Nov 10, 2026",
+      "movies": [
+        {
+          "movie": "Rocky: 50th Anniversary (1976)",
+          "director": "",
+          "showtimes": [
+            "6:55PM",
+            "9:50PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 1 & 2",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 3 & 4",
+          "director": "",
+          "showtimes": [
+            "7:50PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 5 & 6",
+          "director": "",
+          "showtimes": [
+            "9:35PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "La Bola Negra",
+          "director": "",
+          "showtimes": [
+            "6:30PM",
+            "7:10PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Clayface",
+          "director": "",
+          "showtimes": [
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: New Moon (2009)",
+          "director": "",
+          "showtimes": [
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "Rocky: 50th Anniversary (1976)",
+          "director": "",
+          "showtimes": [
+            "6:55PM",
+            "9:50PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 1 & 2",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 3 & 4",
+          "director": "",
+          "showtimes": [
+            "7:50PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 5 & 6",
+          "director": "",
+          "showtimes": [
+            "9:35PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "La Bola Negra",
+          "director": "",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "The Mosquito Bowl",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:40PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Clayface",
+          "director": "",
+          "showtimes": [
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: New Moon (2009)",
+          "director": "",
+          "showtimes": [
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "Rocky: 50th Anniversary (1976)",
+          "director": "",
+          "showtimes": [
+            "6:55PM",
+            "9:50PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 1 & 2",
+          "director": "",
+          "showtimes": [
+            "6:00PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 3 & 4",
+          "director": "",
+          "showtimes": [
+            "7:50PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Heated Rivalry - Episodes 5 & 6",
+          "director": "",
+          "showtimes": [
+            "9:35PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "La Bola Negra",
+          "director": "",
+          "showtimes": [
+            "6:30PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "The Mosquito Bowl",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:40PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "The Cat in the Hat",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Clayface",
+          "director": "",
+          "showtimes": [
+            "7:00PM",
+            "9:45PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: New Moon (2009)",
+          "director": "",
+          "showtimes": [
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "The Mosquito Bowl",
+          "director": "",
+          "showtimes": [
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: Eclipse (2010)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:35PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "The Mosquito Bowl",
+          "director": "",
+          "showtimes": [
+            "12:45PM",
+            "3:45PM",
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: Eclipse (2010)",
+          "director": "",
+          "showtimes": [
+            "12:50PM",
+            "3:50PM",
+            "6:50PM",
+            "9:35PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "The Mosquito Bowl",
+          "director": "",
+          "showtimes": [
+            "12:45PM",
+            "3:45PM",
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: Eclipse (2010)",
+          "director": "",
+          "showtimes": [
+            "12:50PM",
+            "3:50PM",
+            "6:50PM",
+            "9:35PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "The Mosquito Bowl",
+          "director": "",
+          "showtimes": [
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: Eclipse (2010)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:35PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "The Mosquito Bowl",
+          "director": "",
+          "showtimes": [
+            "6:45PM",
+            "9:40PM"
+          ],
+          "url": ""
+        },
+        {
+          "movie": "Twilight: Eclipse (2010)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:35PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Eclipse (2010)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:35PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Eclipse (2010)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:35PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 1 (2011)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 1 (2011)",
+          "director": "",
+          "showtimes": [
+            "12:50PM",
+            "3:50PM",
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 1 (2011)",
+          "director": "",
+          "showtimes": [
+            "12:50PM",
+            "3:50PM",
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 1 (2011)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 1 (2011)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-25": {
+      "label": "Wed, Nov 25, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 1 (2011)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-26": {
+      "label": "Thu, Nov 26, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 1 (2011)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 2 (2012)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 2 (2012)",
+          "director": "",
+          "showtimes": [
+            "12:50PM",
+            "3:50PM",
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 2 (2012)",
+          "director": "",
+          "showtimes": [
+            "12:50PM",
+            "3:50PM",
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-11-30": {
+      "label": "Mon, Nov 30, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 2 (2012)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-12-01": {
+      "label": "Tue, Dec 1, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 2 (2012)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-12-02": {
+      "label": "Wed, Dec 2, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 2 (2012)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "Twilight: Breaking Dawn - Part 2 (2012)",
+          "director": "",
+          "showtimes": [
+            "6:50PM",
+            "9:30PM"
+          ],
+          "url": ""
+        }
+      ]
+    }
+  },
+  "Fox Theatre": {
+    "2026-11-10": {
+      "label": "Tue, Nov 10, 2026",
+      "movies": [
+        {
+          "movie": "& Sons",
+          "director": "",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sons/"
+        },
+        {
+          "movie": "NAZA",
+          "director": "",
+          "showtimes": [
+            "6:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/naza/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "NAZA",
+          "director": "",
+          "showtimes": [
+            "4:15 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/naza/"
+        },
+        {
+          "movie": "Slumber Party: The Devil Wears Prada",
+          "director": "",
+          "showtimes": [
+            "6:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/slumber-party-the-devil-wears-prada/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "9:15 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "NAZA",
+          "director": "",
+          "showtimes": [
+            "3:15 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/naza/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "5:15 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        },
+        {
+          "movie": "The Room w/ Greg Sestero",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-room-w-greg-sestero/"
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "A Talent for Murder",
+          "director": "",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/a-talent-for-murder/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        },
+        {
+          "movie": "Restoration: Wild at Heart",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/restoration-wild-at-heart/"
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "Wildwood",
+          "director": "",
+          "showtimes": [
+            "12:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/wildwood/"
+        },
+        {
+          "movie": "For the Sake of Water",
+          "director": "",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/for-the-sake-of-water/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        },
+        {
+          "movie": "Primetime",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/primetime/"
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "Wildwood",
+          "director": "",
+          "showtimes": [
+            "12:45 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/wildwood/"
+        },
+        {
+          "movie": "Staff Pick: A Hard Day’s Night",
+          "director": "",
+          "showtimes": [
+            "3:45 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/staff-pick-a-hard-days-night/"
+        },
+        {
+          "movie": "A Talent for Murder",
+          "director": "",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/a-talent-for-murder/"
+        },
+        {
+          "movie": "Primetime",
+          "director": "",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/primetime/"
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "A Talent for Murder",
+          "director": "",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/a-talent-for-murder/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        },
+        {
+          "movie": "Primetime",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/primetime/"
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "De Gaulle: Résistance",
+          "director": "",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/de-gaulle-resistance/"
+        },
+        {
+          "movie": "Warren Miller’s DAYS OFF",
+          "director": "",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/warren-millers-days-off/"
+        },
+        {
+          "movie": "Restoration: Wild at Heart",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/restoration-wild-at-heart/"
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "De Gaulle: Résistance",
+          "director": "",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/de-gaulle-resistance/"
+        },
+        {
+          "movie": "Two Seasons, Two Strangers Director Q&A",
+          "director": "",
+          "showtimes": [
+            "6:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/two-seasons-two-strangers-director-qa/"
+        },
+        {
+          "movie": "Primetime",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/primetime/"
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "A Talent for Murder",
+          "director": "",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/a-talent-for-murder/"
+        },
+        {
+          "movie": "De Gaulle: Résistance",
+          "director": "",
+          "showtimes": [
+            "5:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/de-gaulle-resistance/"
+        },
+        {
+          "movie": "Warren Miller’s DAYS OFF",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/warren-millers-days-off/"
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "Wildwood",
+          "director": "",
+          "showtimes": [
+            "12:40 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/wildwood/"
+        },
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "3:40 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "The Only Living Pickpocket in New York",
+          "director": "",
+          "showtimes": [
+            "6:40 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-york/"
+        },
+        {
+          "movie": "The Zone: Blade Runner 2049",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-zone-blade-runner-2049/"
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "Wildwood",
+          "director": "",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/wildwood/"
+        },
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "The Room w/ Greg Sestero",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-room-w-greg-sestero/"
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "Ten Short Films Festival",
+          "director": "",
+          "showtimes": [
+            "12:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/ten-short-films-festival/"
+        },
+        {
+          "movie": "Wildwood",
+          "director": "",
+          "showtimes": [
+            "2:45 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/wildwood/"
+        },
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "5:50 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "The Room w/ Greg Sestero",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-room-w-greg-sestero/"
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "6:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "The Only Living Pickpocket in New York",
+          "director": "",
+          "showtimes": [
+            "9:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-york/"
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "The Only Living Pickpocket in New York",
+          "director": "",
+          "showtimes": [
+            "3:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-york/"
+        },
+        {
+          "movie": "Wildwood",
+          "director": "",
+          "showtimes": [
+            "5:45 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/wildwood/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "8:45 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        }
+      ]
+    },
+    "2026-11-25": {
+      "label": "Wed, Nov 25, 2026",
+      "movies": [
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "3:15 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "The Only Living Pickpocket in New York",
+          "director": "",
+          "showtimes": [
+            "6:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-york/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "8:40 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        }
+      ]
+    },
+    "2026-11-26": {
+      "label": "Thu, Nov 26, 2026",
+      "movies": [
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "Drawn In: The Girl Who Leapt Through Time",
+          "director": "",
+          "showtimes": [
+            "9:10 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/drawn-in-the-girl-who-leapt-through-time/"
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "",
+          "showtimes": [
+            "12:30 pm",
+            "6:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/club-kid/"
+        },
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "The Devils",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-devils/"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "",
+          "showtimes": [
+            "12:00 pm",
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/club-kid/"
+        },
+        {
+          "movie": "The Piano",
+          "director": "",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-piano/"
+        },
+        {
+          "movie": "Pulp Fiction",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/pulp-fiction/"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "Golden Age: The Big Sleep",
+          "director": "",
+          "showtimes": [
+            "12:45 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/golden-age-the-big-sleep/"
+        },
+        {
+          "movie": "Club Kid",
+          "director": "",
+          "showtimes": [
+            "3:30 pm",
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/club-kid/"
+        },
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "6:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "label": "Mon, Nov 30, 2026",
+      "movies": [
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "2:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        },
+        {
+          "movie": "The Piano",
+          "director": "",
+          "showtimes": [
+            "6:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/the-piano/"
+        },
+        {
+          "movie": "Club Kid",
+          "director": "",
+          "showtimes": [
+            "9:15 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/club-kid/"
+        }
+      ]
+    },
+    "2026-12-01": {
+      "label": "Tue, Dec 1, 2026",
+      "movies": [
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "3:20 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "Club Kid",
+          "director": "",
+          "showtimes": [
+            "6:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/club-kid/"
+        },
+        {
+          "movie": "Your Mother Your Mother Your Mother",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/your-mother-your-mother-your-mother/"
+        }
+      ]
+    },
+    "2026-12-02": {
+      "label": "Wed, Dec 2, 2026",
+      "movies": [
+        {
+          "movie": "Sense and Sensibility (2026)",
+          "director": "",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
+        },
+        {
+          "movie": "Club Kid",
+          "director": "",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/club-kid/"
+        },
+        {
+          "movie": "You Can See Everything",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/you-can-see-everything/"
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "Club Kid",
+          "director": "",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/club-kid/"
+        },
+        {
+          "movie": "Battle of the Sexes: Birth",
+          "director": "",
+          "showtimes": [
+            "6:40 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/battle-of-the-sexes-birth/"
+        },
+        {
+          "movie": "Your Mother Your Mother Your Mother",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/your-mother-your-mother-your-mother/"
+        }
+      ]
+    },
+    "2026-12-04": {
+      "label": "Fri, Dec 4, 2026",
+      "movies": [
+        {
+          "movie": "Moulin Rouge! w/ Live Performance from BoylesqueTO",
+          "director": "",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/moulin-rouge-w-live-performance-from-boylesqueto/"
+        }
+      ]
+    },
+    "2026-12-09": {
+      "label": "Wed, Dec 9, 2026",
+      "movies": [
+        {
+          "movie": "Ratatouille",
+          "director": "",
+          "showtimes": [
+            "6:45 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/ratatouille/"
+        }
+      ]
+    },
+    "2026-12-10": {
+      "label": "Thu, Dec 10, 2026",
+      "movies": [
+        {
+          "movie": "Blast of Silence",
+          "director": "",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://www.foxtheatre.ca/movies/blast-of-silence/"
+        }
+      ]
+    }
+  },
+  "Revue Cinema": {
+    "2026-11-09": {
+      "label": "Mon, Nov 9, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Revue Event: CASINO ROYALE (2006) - New 4K Restoration!",
+          "director": "Martin Campbell",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-casino-royale-2006-new-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-10": {
+      "label": "Tue, Nov 10, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "The Black Nerds: BLACK ZOMBIE (2026)",
+          "director": "Maya Annik Bedward",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-black-nerds-black-zombie-2026/"
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Psych-Out Cinema:  TRAINSPOTTING (1996) - New 4K Restoration!",
+          "director": "Danny Boyle",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/psych-out-cinema-trainspotting-1996-new-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Stompbox: SCREAM OF MY BLOOD: A GOGOL BORDELLO STORY",
+          "director": "Eric Weinrib",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/stompbox-scream-of-my-blood-a-gogol-bordello-story/"
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "Zapruder Films: NIRVANNA THE BAND THE SHOW - Season 2 (episodes 1 - 4) - With Special Guests In Attendance!",
+          "director": "Matt Johnson",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/zapruder-films-nirvanna-the-band-the-show-season-2-episodes-1-4/"
+        },
+        {
+          "movie": "Drunken Cinema: FRIDAY THE 13TH (2009) - Presented on 35mm!",
+          "director": "Marcus Nispel",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/drunken-cinema-friday-the-13th-2009-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "Zapruder Films: NIRVANNA THE BAND THE SHOW - Season 2 (Episodes 5-8) - With Special Guests In Attendance!",
+          "director": "Matt Johnson",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/zapruder-films-nirvanna-the-band-the-show-season-2-episodes-5-8-with-special-guests-in-attendance/"
+        },
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Destination Love: DAYS OF BEING WILD (1990) - New 4K Restoration!",
+          "director": "Wong Kar-Wai",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/destination-love-days-of-being-wild-1990-new-4k-restoration/"
+        },
+        {
+          "movie": "Black Belt Cinema: NINJA TERMINATOR - 40th Anniversary Screening!",
+          "director": "Godfrey Ho",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/black-belt-cinema-ninja-terminator-40th-anniversary-screening/"
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "An Extraordinary Filmmaker: Elvira Notari",
+          "director": "Valerio Ciriaci",
+          "showtimes": [
+            "11:30am"
+          ],
+          "url": "https://revuecinema.ca/films/an-extraordinary-filmmaker-elvira-notari/"
+        },
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "The Staff Pick Of The Month: WALK HARD: THE DEWEY COX STORY (2007)",
+          "director": "Jake Kasdan",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-staff-pick-of-the-month-walk-hard-the-dewey-cox-story-2007/"
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "Destination Love: IN THE MOOD FOR LOVE (2000) - New Restoration!",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "6:30pm",
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-in-the-mood-for-love-2000-new-restoration/"
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "(Not-So) Terrible Twos: FINAL DESTINATION 2 (2003)",
+          "director": "David R. Ellis",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/not-so-terrible-twos-final-destination-2-2003/"
+        },
+        {
+          "movie": "Destination Love: 2046",
+          "director": "Wong Kar-Wai",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/destination-love-2046/"
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: LALKA",
+          "director": "Maciej Kawalski",
+          "showtimes": [
+            "6pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-lalka/"
+        },
+        {
+          "movie": "Destination Love: CHUNGKING EXPRESS (1994) - 4K Restoration!",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/chungking-express-1994-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: The Passenger Andrzej Munk (Pasau017cer Andrzej Munk)",
+          "director": "Michal Bielawski",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-the-passenger-andrzej-munk-pasazer-andrzej-munk/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: Dzieu0144 Dziecka ksiu0119dza Jana Kaczkowskiego",
+          "director": "Artur Wierzbicki",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-dzien-dziecka-ksiedza-jana-kaczkowskiego/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: OUR REVOLUTION (Nasza rewolucja)",
+          "director": "Piotr Domalewski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-our-revolution-nasza-rewolucja/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: ERUPCIA",
+          "director": "Pete Ohs",
+          "showtimes": [
+            "9pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-erupcia/"
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: DOUBLE TROUBLE  (Kumotry)",
+          "director": "Emilia Sniegoska",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-double-trouble-kumotry/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: HEEL (Dobry chu0142opiec)",
+          "director": "Jan Komasa",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-heel-dobry-chlopiec/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: LALKA",
+          "director": "Maciej Kawalski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-lalka/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: HOT SPOT",
+          "director": "Agnieszka Smoczynska",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-hot-spot/"
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "CLOSED FOR PRIVATE RENTAL",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "1pm"
+          ],
+          "url": "https://revuecinema.ca/films/closed-for-private-rental/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: PICASSO'S MERMAID (Syrenka Picassa)",
+          "director": "Janusz Zaorski",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-picassos-mermaid-syrenka-picassa/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: FATHERLAND (Ojczyzna)",
+          "director": "Pawel Pawlikowski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-fatherland-ojczyzna/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: TELL ME WHAT YOU FEEL (Powiedz mi, co czujesz)",
+          "director": "Lukasz Ronduda",
+          "showtimes": [
+            "9pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-tell-me-what-you-feel-powiedz-mi-co-czujesz/"
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: LALKA",
+          "director": "Maciej Kawalski",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-lalka/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: WILD WILD EAST (Dziki, dziki wschu00f3d)",
+          "director": "Jan Holoubek",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-wild-wild-east-dziki-dziki-wschod/"
+        },
+        {
+          "movie": "EKRAN Toronto Film Festival: THROUGH THE WALL (Przez u015bcianu0119)",
+          "director": "Maciej Sobieszczanski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-film-festival-through-the-wall-przez-sciane/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: THE CAULIFLOWER OF DESTINY (Kalafior przeznaczenia)",
+          "director": "Anna Urbanczyk",
+          "showtimes": [
+            "9pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-the-cauliflower-of-destiny-kalafior-przeznaczenia/"
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "Revue Event: THE TWILIGHT SAGA: NEW MOON (2009)",
+          "director": "Chris Weitz",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-the-twilight-saga-new-moon/"
+        },
+        {
+          "movie": "When Animals Attack: THE EDGE (1997) - Presented on 35mm!",
+          "director": "Lee Tamahori",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/when-animals-attack-the-edge-1997-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "Hold Up: REALITY BITES (1994)",
+          "director": "Ben Stiller",
+          "showtimes": [
+            "6:45pm"
+          ],
+          "url": "https://revuecinema.ca/films/hold-up-reality-bites-1994/"
+        }
+      ]
+    },
+    "2026-11-25": {
+      "label": "Wed, Nov 25, 2026",
+      "movies": [
+        {
+          "movie": "Paid In Sweat: FIGHT CLUB (1999) - 4K Restoration!",
+          "director": "David Fincher",
+          "showtimes": [
+            "6:15pm"
+          ],
+          "url": "https://revuecinema.ca/films/paid-in-sweat-fight-club-1999-4k-restoration/"
+        },
+        {
+          "movie": "Revue Event: BEGOTTEN (1991) - New 4K Restoration!",
+          "director": "E. Elias Merhige",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-begotten-1991-new-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-26": {
+      "label": "Thu, Nov 26, 2026",
+      "movies": [
+        {
+          "movie": "Designing The Movies: GILDA (1946) - New 4K Restoration!",
+          "director": "Charles Vidor",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/designing-the-movies-gilda-1946-new-4k-restoration/"
+        },
+        {
+          "movie": "Nightmare Alley: PULSE - 25th Anniversary Screening!",
+          "director": "Kiyoshi Kurosawa",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/nightmare-alley-pulse-25th-anniversary-screening/"
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Neon Dreams: CRASH (1996) - Presented on 35mm!",
+          "director": "David Cronenberg",
+          "showtimes": [
+            "6:30pm",
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/neon-dreams-crash-1996-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "Anime At The Revue: COCOON: ONE SUMMER OF GIRLHOOD",
+          "director": "Yukimitsu Ina",
+          "showtimes": [
+            "1:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/anime-at-the-revue-cocoon-one-summer-of-childhood/"
+        },
+        {
+          "movie": "Throwback Cinema: THE NIGHTMARE BEFORE CHRISTMAS",
+          "director": "Henry Selick",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/throwback-cinema-the-nightmare-before-christmas/"
+        },
+        {
+          "movie": "Dumpster Raccoon: BATMAN (1966) and MEXICAN BATWOMAN DOUBLE BILL!",
+          "director": "Leslie H. Martinson",
+          "showtimes": [
+            "7pm",
+            "9:40pm"
+          ],
+          "url": "https://revuecinema.ca/films/dumpster-raccoon-batman-66-and-mexican-batwoman-double-bill/"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "CLOSED FOR PRIVATE RENTAL",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "1pm"
+          ],
+          "url": "https://revuecinema.ca/films/closed-for-private-rental/"
+        },
+        {
+          "movie": "Silent Revue: HE WHO GETS SLAPPED (1924)",
+          "director": "Victor Sjöström",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/silent-revue-he-who-gets-slapped-1924/"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "label": "Mon, Nov 30, 2026",
+      "movies": [
+        {
+          "movie": "Revue Event: HEATED RIVALRY Marathon!",
+          "director": "Jacob Tierney",
+          "showtimes": [
+            "6:15pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-heated-rivalry-marathon/"
+        }
+      ]
+    },
+    "2026-12-01": {
+      "label": "Tue, Dec 1, 2026",
+      "movies": [
+        {
+          "movie": "Revue Event: THE FIN (2026) - Toronto Theatrical Premiere with director  Park Sye-young in attendance!",
+          "director": "Park Sye-young",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-the-fin-2026-toronto-theatrical-premiere-with-director-park-sye-young-in-attendance/"
+        },
+        {
+          "movie": "35 on 35: THE RAPTURE (1991) - Presented on 35mm!",
+          "director": "Michael Tolkin",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/35-on-35-the-rapture-1991-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-12-02": {
+      "label": "Wed, Dec 2, 2026",
+      "movies": [
+        {
+          "movie": "X-Mas Horror Classics: GREMLINS (1984)",
+          "director": "Joe Dante",
+          "showtimes": [
+            "6:45pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-gremlins-40th-anniversary-screening/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: BLACK CHRISTMAS (1974) - Presented on New 35mm Print!",
+          "director": "Bob Clark",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "X-Mas Horror Classics: NIGHT OF THE COMET - Presented on 35mm!",
+          "director": "Thom Eberhardt",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/night-of-the-comet/"
+        }
+      ]
+    },
+    "2026-12-04": {
+      "label": "Fri, Dec 4, 2026",
+      "movies": [
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "3pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        },
+        {
+          "movie": "Drunken Cinema: DIE HARD (1988)  - Presented on 35mm!",
+          "director": "John McTiernan",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/drunken-cinema-die-hard-1988/"
+        }
+      ]
+    },
+    "2026-12-05": {
+      "label": "Sat, Dec 5, 2026",
+      "movies": [
+        {
+          "movie": "Christmas Classics: HOME ALONE (1990)",
+          "director": "Chris Columbus",
+          "showtimes": [
+            "12:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/christmas-classics-home-alone-1990/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: BLACK CHRISTMAS (1974) - Presented on New 35mm Print!",
+          "director": "Bob Clark",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/"
+        },
+        {
+          "movie": "Drunken Cinema: DIE HARD (1988)  - Presented on 35mm!",
+          "director": "John McTiernan",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/drunken-cinema-die-hard-1988/"
+        }
+      ]
+    },
+    "2026-12-06": {
+      "label": "Sun, Dec 6, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "3pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: BLACK CHRISTMAS (1974) - Presented on New 35mm Print!",
+          "director": "Bob Clark",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/"
+        },
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        }
+      ]
+    },
+    "2026-12-07": {
+      "label": "Mon, Dec 7, 2026",
+      "movies": [
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        },
+        {
+          "movie": "Anime At The Revue: TOKYO GODFATHERS (2003)",
+          "director": "Satoshi Kon",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003/"
+        },
+        {
+          "movie": "Stompbox: WELCOME SPACE BROTHERS - Toronto Theatrical Premiere!",
+          "director": "Jodi Wille",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/stompbox-welcome-space-brothers-toronto-theatrical-premiere-2/"
+        }
+      ]
+    },
+    "2026-12-08": {
+      "label": "Tue, Dec 8, 2026",
+      "movies": [
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "6:15pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        },
+        {
+          "movie": "Anime At The Revue: TOKYO GODFATHERS (2003)",
+          "director": "Satoshi Kon",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003/"
+        }
+      ]
+    },
+    "2026-12-09": {
+      "label": "Wed, Dec 9, 2026",
+      "movies": [
+        {
+          "movie": "St. Joseph's Health Centre Holiday Fundraiser Screening: ELF (2003)",
+          "director": "Jon Favreau",
+          "showtimes": [
+            "6:45pm"
+          ],
+          "url": "https://revuecinema.ca/films/st-josephs-health-centre-holiday-fundraiser-screening-elf-2003/"
+        },
+        {
+          "movie": "When Animals Attacks: THE REVENANT (2015)",
+          "director": "Alejandro G. Iñárritu",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/when-animals-attacks-the-revenant-2015/"
+        }
+      ]
+    },
+    "2026-12-10": {
+      "label": "Thu, Dec 10, 2026",
+      "movies": [
+        {
+          "movie": "Designing The Movies: IN BRUGES (2008)",
+          "director": "Martin McDonagh",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/designing-the-movies-in-bruges-2008/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: TO ALL A GOODNIGHT (1980)",
+          "director": "David Hess",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-to-all-a-goodnight-1980/"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "label": "Fri, Dec 11, 2026",
+      "movies": [
+        {
+          "movie": "Christmas Classics: ERNEST SAVES CHRISTMAS (1988) - Presented on 35mm!",
+          "director": "John Cherry",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/christmas-classics-ernest-saves-christmas-1988-presented-on-35mm/"
+        },
+        {
+          "movie": "Neon Dreams: MICHAEL CLAYTON (2007)",
+          "director": "Tony Gilroy",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/neon-dreams-michael-clayton-2007/"
+        }
+      ]
+    },
+    "2026-12-12": {
+      "label": "Sat, Dec 12, 2026",
+      "movies": [
+        {
+          "movie": "Stompbox: THE SATURDAY MORNING ALL-YOU-CAN-EAT CEREAL CARTOON PARTY (CHRISTMAS EDITION)",
+          "director": "Jacob Tierney",
+          "showtimes": [
+            "10am"
+          ],
+          "url": "https://revuecinema.ca/films/stompbox-the-saturday-morning-all-you-can-eat-cereal-cartoon-party-christmas-edition/"
+        },
+        {
+          "movie": "Throwback Cinema: HOOK (1991) - 4K Restoration!",
+          "director": "Steven Spielberg",
+          "showtimes": [
+            "3pm"
+          ],
+          "url": "https://revuecinema.ca/films/throwback-cinema-hook-1991-4k-restoration/"
+        },
+        {
+          "movie": "Christmas Classics: ERNEST SAVES CHRISTMAS (1988) - Presented on 35mm!",
+          "director": "John Cherry",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/christmas-classics-ernest-saves-christmas-1988-presented-on-35mm/"
+        },
+        {
+          "movie": "Dumpster Raccoon: LES MISERABLES SINGALONG AND OPEN STAGE HOLIDAY SPECTACULAR",
+          "director": "Tom Hooper",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/dumpster-raccoon-les-miserables-singalong-and-open-stage-holiday-spectacular/"
+        }
+      ]
+    }
+  }
+}

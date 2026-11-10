@@ -1,7 +1,4 @@
 """
-Cineplex scraper -> movie dictionary.
-
-Output shape (written to cineplex_movies.json):
 {
   "Movie Title": {
     "Scotiabank Theatre Toronto": {"Fri, Oct 9": ["4:00 PM", "7:15 PM"], ...},
@@ -9,9 +6,6 @@ Output shape (written to cineplex_movies.json):
   },
   ...
 }
-
-Requirements:  pip install selenium   (Selenium 4.6+ fetches chromedriver itself)
-Run:           python cineplex_scraper.py            (add --headless to hide the browser)
 """
 
 import argparse
@@ -35,9 +29,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 
 import threading
 
-MAX_WORKERS = 3  # more browsers than this puts too much load on Cineplex at once
-
-
+MAX_WORKERS = 3
 
 HOME_URL = "https://www.cineplex.com/"
 
@@ -45,26 +37,20 @@ THEATRES = [
     "Scotiabank Theatre Toronto",
     "Cineplex Cinemas Yonge-Dundas and VIP",
 ]
-
-# International titles containing any of these words are added to the blacklist.
 INTERNATIONAL_KEYWORDS = ["punjab", "hindi", "tagalog"]
 
-# Tab id -> grid container id
 TABS = {
     "events": ("category-tab-event", "cineplex-Events-category-grid-container"),
     "international": ("category-tab-international", "cineplex-International-category-grid-container"),
     "all": ("category-tab-all", "cineplex-Movies-category-grid-container"),
 }
 
-# Class names on cineplex.com carry build hashes (e.g. __1oDm1). Matching on the
-# stable prefix keeps the script working after their next deploy.
 def cls(prefix: str) -> str:
     return f"contains(@class, '{prefix}')"
 
 
 SCREEN_CONTAINER = "HomepageCategoryTabs_screenContainer"
 
-#movie - date - theatre
 SELECT_BUTTONS = "ShowtimesContent_selectButtonsContainer"
 
 MOVIES_CONTAINER = "SelectMoviesDrawer_moviesContainer"
@@ -73,14 +59,14 @@ MOVIE_TITLE = "SelectMoviesDrawer_movieTitle"
 
 SHOWTIME_DETAILS = "MovieDetails_showtimeDetailsContainer"
 
-SHOW_MORE_BUTTON = "ShowMoreCard_card__18L8Z"  # the "show more" button in each homepage grid
-SHOW_MORE = "ShowMoreCard_card"  # prefix, used only if the exact class above disappears
+# the "show more" button in each homepage grid
+SHOW_MORE_BUTTON = "ShowMoreCard_card__18L8Z"
+# prefix, used only if the exact class above disappears
+SHOW_MORE = "ShowMoreCard_card"
 
-# id="metanav-route-9-container"
 BACK_CONTAINER="metanav-route-9-container"
 
-DATE_BUTTON = "SelectDateDrawer_dateContainer__UOXZm"  # one button per date in the date drawer
-
+DATE_BUTTON = "SelectDateDrawer_dateContainer__UOXZm"
 
 # --------------------------------------------------------------------------- helpers
 
@@ -110,11 +96,13 @@ def dismiss_cookie_banner(driver, timeout=2):
         safe_click(driver, btn)
         time.sleep(1)
     except TimeoutException:
-        pass  # banner didn't appear
+        pass
 
 
 def grid_container(driver, grid_id, timeout=2):
-    """Grid lives in the sibling of HomepageCategoryTabs_screenContainer."""
+    """
+    Grid lives in the sibling of HomepageCategoryTabs_screenContainer.
+    """
     xpath = (
         f"//div[{cls(SCREEN_CONTAINER)}]/following-sibling::*//*[@id='{grid_id}']"
         f" | //div[{cls(SCREEN_CONTAINER)}]/following-sibling::*[@id='{grid_id}']"
@@ -122,21 +110,23 @@ def grid_container(driver, grid_id, timeout=2):
     try:
         return WebDriverWait(driver, timeout).until(EC.presence_of_element_located((By.XPATH, xpath)))
     except TimeoutException:
-        # Fall back to the id alone if the sibling structure changes.
         return WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.ID, grid_id)))
 
 
 def find_show_more(container):
-    """Return the button with class ShowMoreCard_card__18L8Z nested in the grid, or None."""
+    """
+    Return the button with class ShowMoreCard_card__18L8Z nested in the grid, or None.
+    """
     buttons = container.find_elements(By.CLASS_NAME, SHOW_MORE_BUTTON)
     if not buttons:
-        # Fallback in case Cineplex redeploys and the __18L8Z suffix changes.
         buttons = container.find_elements(By.XPATH, f".//*[{cls(SHOW_MORE)}]")
     return buttons[0] if buttons else None
 
 
 def expand_grid(driver, grid_id, max_clicks=100):
-    """While a ShowMoreCard_card__18L8Z button exists in the grid, click it and wait 1s."""
+    """
+    While a ShowMoreCard_card__18L8Z button exists in the grid, click it and wait 1s.
+    """
     clicks = 0
     for _ in range(max_clicks):
         container = grid_container(driver, grid_id)
@@ -148,13 +138,15 @@ def expand_grid(driver, grid_id, max_clicks=100):
             safe_click(driver, button)
             clicks += 1
         except StaleElementReferenceException:
-            pass  # grid re-rendered mid-click; re-query on the next pass
+            pass
         time.sleep(1)
     print(f"[{grid_id}] stopped after {max_clicks} clicks; show-more button still present")
 
 
 def grid_titles(driver, grid_id, links=None):
-    """Collect movie names from a homepage grid (tries several card patterns)."""
+    """
+    Collect movie names from a homepage grid (tries several card patterns).
+    """
     container = grid_container(driver, grid_id)
     titles = []
     for xp in [
@@ -162,7 +154,6 @@ def grid_titles(driver, grid_id, links=None):
         ".//a[@aria-label]",
         ".//img[@alt]",
     ]:
-        # Skip anything inside the show-more card so its label isn't taken as a title.
         xp += f"[not(ancestor-or-self::*[{cls(SHOW_MORE)}])]"
         els = container.find_elements(By.XPATH, xp)
         for el in els:
@@ -173,7 +164,7 @@ def grid_titles(driver, grid_id, links=None):
                 if links is not None:
                     anchors = el.find_elements(By.XPATH, "./ancestor-or-self::a[@href][1]")
                     if anchors:
-                        links[norm(t)] = anchors[0].get_attribute("href")  # absolute URL
+                        links[norm(t)] = anchors[0].get_attribute("href")
         if titles:
             break
     return titles
@@ -212,7 +203,9 @@ def go_back(driver, testid):
 
 
 def open_drawer_root(driver):
-    """Best guess at the currently open drawer/dialog element."""
+    """
+    Best guess at the currently open drawer/dialog element.
+    """
     for xp in ["//*[@role='dialog']", "//*[contains(@class,'Drawer')]"]:
         els = [e for e in driver.find_elements(By.XPATH, xp) if e.is_displayed()]
         if els:
@@ -243,7 +236,6 @@ def drawer_movie_titles(driver):
 
 
 def pick_movie(driver, title):
-        # 4. Tickets page
     tickets = WebDriverWait(driver, 1).until(
         EC.element_to_be_clickable((By.CSS_SELECTOR, "#meta-nav-container--tickets #meta-nav-menu--tickets"))
     )
@@ -310,7 +302,9 @@ def pick_movie(driver, title):
     # return True
 
 def pick_theatre(driver, theatre):
-    """Expand this theatre's accordion section (without collapsing it if already open)."""
+    """
+    Expand this theatre's accordion section (without collapsing it if already open).
+    """
     xpath = (
         "//button[contains(@class,'TheatreAccordionItem_accordionButton')]"
         f"[.//h2[normalize-space(.)=\"{theatre}\"]]"
@@ -341,8 +335,10 @@ def pick_theatre(driver, theatre):
 
 
 def date_buttons(driver, timeout=5):
-    """Date options in the open date drawer: only buttons with class
-    SelectDateDrawer_dateContainer__UOXZm (so the Back button is ignored)."""
+    """
+    Date options in the open date drawer: only buttons with class
+    SelectDateDrawer_dateContainer__UOXZm (so the Back button is ignored).
+    """
     xpath = f"//*[contains(concat(' ', normalize-space(@class), ' '), ' {DATE_BUTTON} ')]"
     try:
         WebDriverWait(driver, timeout).until(lambda d: d.find_elements(By.XPATH, xpath))
@@ -430,12 +426,9 @@ def build_driver(headless):
     opts.add_experimental_option("useAutomationExtension", False)
     driver = webdriver.Chrome(options=opts)
 
-    # Headless Chrome reports "HeadlessChrome" in its UA; swap that for the real
-    # installed version so the UA always matches the actual browser.
     ua = driver.execute_script("return navigator.userAgent").replace("HeadlessChrome", "Chrome")
     driver.execute_cdp_cmd("Network.setUserAgentOverride", {"userAgent": ua})
 
-    # Runs on every page load (a plain execute_script would only hit about:blank).
     driver.execute_cdp_cmd(
         "Page.addScriptToEvaluateOnNewDocument",
         {"source": "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"},
@@ -450,7 +443,9 @@ DATE_RE = re.compile(r"([A-Z][a-z]+ \d{1,2}, \d{4})")
 
 
 def parse_date(label):
-    """'Tomorrow\\nOctober 15, 2026' -> datetime.date(2026, 10, 15), or None."""
+    """
+    'Tomorrow\\nOctober 15, 2026' -> datetime.date(2026, 10, 15), or None.
+    """
     m = DATE_RE.search(label or "")
     if not m:
         return None
@@ -461,8 +456,9 @@ def parse_date(label):
 
 
 def clean_times(raw_times):
-    """Keep only real times ('Preview seats' etc. dropped), format as '4:20PM',
-    remove duplicates and sort from earliest to latest."""
+    """
+    Keep only real times ('Preview seats' etc. dropped), format as '4:20PM', remove duplicates and sort from earliest to latest.
+    """
     found = {}
     for t in raw_times:
         m = TIME_RE.match(t)
@@ -475,9 +471,10 @@ def clean_times(raw_times):
 
 
 def restructure(raw, urls):
-    """{movie: {theatre: {date_label: [times]}}}
-    -> {theatre: {"YYYY-MM-DD": {"label": ..., "movies": [{movie, director,
-       showtimes, url, programme_types}]}}}   (same shape as the TIFF output)"""
+    """
+    {movie: {theatre: {date_label: [times]}}}
+    -> {theatre: {"YYYY-MM-DD": {"label": ..., "movies": [{movie, director, showtimes, url, programme_types}]}}}   (same shape as the TIFF output)
+    """
     out = {}
     for movie, theatres in raw.items():
         for theatre, dates in theatres.items():
@@ -492,12 +489,11 @@ def restructure(raw, urls):
                 )
                 day["movies"].append({
                     "movie": movie,
-                    "director": None,        # Cineplex's pages scraped here don't list it
+                    "director": None,
                     "showtimes": showtimes,
                     "url": urls.get(norm(movie)),
-                    "programme_types": [],   # no equivalent category on Cineplex
+                    "programme_types": [],
                 })
-    # Sort dates and movies so the file reads in order.
     for theatre in out:
         out[theatre] = dict(sorted(out[theatre].items()))
         for day in out[theatre].values():
@@ -505,10 +501,10 @@ def restructure(raw, urls):
     return out
 
 
-
-
 def scrape_movie(driver, movie, tag=""):
-    """Showtimes for one movie: {theatre: {date_label: [times]}}."""
+    """
+    Showtimes for one movie: {theatre: {date_label: [times]}}.
+    """
     print(f"{tag}> {movie}")
     per_theatre = {}
     for theatre in THEATRES:
@@ -534,8 +530,9 @@ def scrape_movie(driver, movie, tag=""):
 
 
 def movie_worker(wid, todo, result, lock, headless):
-    """Own browser, starts at the homepage, takes movies off the shared list
-    (removing them so no other thread repeats one) until it's empty."""
+    """
+    Own browser, starts at the homepage, takes movies off the shared list (removing them so no other thread repeats one) until it's empty.
+    """
     tag = f"[w{wid}] "
     driver = build_driver(headless)
     try:
@@ -560,35 +557,27 @@ def movie_worker(wid, todo, result, lock, headless):
 
 
 def scrape(headless=True, workers=MAX_WORKERS):
-
     driver = build_driver(headless)
     try:
         driver.get(HOME_URL)
         dismiss_cookie_banner(driver)
-        # 1. Events -> blacklist
-        blacklist = scrape_tab(driver, "events")
 
-        # 2. International -> keep only titles with punjab/hindi/tagalog, add to blacklist
+        blacklist = scrape_tab(driver, "events")
         international = scrape_tab(driver, "international")
         flagged = [t for t in international if any(k in norm(t) for k in INTERNATIONAL_KEYWORDS)]
         blacklist += flagged
         print(f"Blacklist: {len(blacklist)} titles ({len(flagged)} from international)")
 
-        # 3. All movies minus blacklist
         blocked = {norm(t) for t in blacklist}
         movie_urls = {}
         all_movies = scrape_tab(driver, "all", links=movie_urls)
         movies = [m for m in all_movies if norm(m) not in blocked]
         print(f"Movies to scrape: {len(movies)}")
         
-        # movies = ["Street Fighter"]
-        # 4. Tickets page
         tickets = WebDriverWait(driver, 1).until(
             EC.element_to_be_clickable((By.CSS_SELECTOR, "#meta-nav-container--tickets #meta-nav-menu--tickets"))
         )
         safe_click(driver, tickets)
-        # time.sleep(2)
-        # dismiss_cookie_banner(driver, timeout=3)
 
         available = {norm(t) for t in drawer_movie_titles(driver)}
 
@@ -599,7 +588,7 @@ def scrape(headless=True, workers=MAX_WORKERS):
             else:
                 print(f"  - {movie}: not in tickets drawer, skipped")
     finally:
-        driver.quit()  # list is built; this browser isn't needed any more
+        driver.quit()
 
     workers = max(1, min(workers, MAX_WORKERS, len(todo)))
     result, lock = {}, threading.Lock()
@@ -610,7 +599,7 @@ def scrape(headless=True, workers=MAX_WORKERS):
     ]
     for t in threads:
         t.start()
-        time.sleep(2)  # stagger start-up so the homepage isn't hit all at once
+        time.sleep(2)
     for t in threads:
         t.join()
 
@@ -696,6 +685,25 @@ def main():
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
     print(f"Saved {len(output)} theatres to {args.out}")
+
+
+# --------------------------------------------------------------------------- entry point for main.py
+
+NAMES = tuple(THEATRES)
+
+
+def scrape_cineplex() -> dict:
+    """
+    Returns { theatre_name: { "YYYY-MM-DD": { "label": ..., "movies": [...] } } }
+    """
+    print("\n[Cineplex] Starting scrape of " + ", ".join(NAMES) + "...")
+    theatres = scrape(headless=True)
+
+    for name, days in theatres.items():
+        total = sum(len(d["movies"]) for d in days.values())
+        print(f"[Cineplex] {name}: {total} film(s) across {len(days)} day(s).")
+    return theatres
+
 
 if __name__ == "__main__":
     main()
