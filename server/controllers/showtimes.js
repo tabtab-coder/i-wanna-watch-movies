@@ -1,6 +1,6 @@
 const router = require('express').Router()
 
-const { Showtime } = require('../models')
+const { Showtime, Listing, Theater, Film } = require('../models')
 
 const FIELDS = ['listingId', 'showDate', 'showTime']
 
@@ -9,6 +9,8 @@ router.get('/', async (req, res) => {
   const where = req.query.date ? { showDate: req.query.date } : {}
   const showtimes = await Showtime.findAll({
     where,
+    // join through listings so each showtime carries its theater and film
+    include: { model: Listing, include: [Theater, Film] },
     order: [['showDate', 'ASC'], ['showTime', 'ASC']],
   })
   res.json(showtimes)

@@ -25,6 +25,15 @@ Film.init(
     posterUrl: {
       type: DataTypes.TEXT,
     },
+    popularity: {
+      type: DataTypes.FLOAT,
+    },
+    runtime: {
+      type: DataTypes.INTEGER,
+    },
+    tmdb_id: { 
+      type: DataTypes.INTEGER,
+    },
   },
   {
     sequelize,

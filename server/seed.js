@@ -65,7 +65,8 @@ const findOrCreateFilm = async ({ title, director, year }, transaction) => {
 // Runs after the imports, outside their transactions, so a TMDB failure
 // can't roll back a theater's listings.
 const fetchMissingTmdbData = async () => {
-  const films = await Film.findAll({ where: { score: null, posterUrl: null } })
+  // const films = await Film.findAll({ where: { score: null, posterUrl: null } })
+  const films = await Film.findAll({ where: { runtime: null } })
   let matched = 0
   for (const film of films) {
     try {
