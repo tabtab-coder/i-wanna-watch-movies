@@ -29,3 +29,104 @@
   z-index: 1000;
   pointer-events: none;
 }
+
+/* vhs background */
+
+@font-face {
+  font-family: 'VCR OSD Mono';
+  src: url('/fonts/VCR_OSD_MONO_1.001.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.vhs-screen {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  /* height: 400px; */
+  background-color: #0000cc;
+  overflow: hidden;
+}
+
+.vhs-text {
+  font-family: 'VCR OSD Mono', monospace;
+  font-size: 4rem;
+  color: #ffffff;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-shadow: 
+    -2px -2px 0 #000,  
+     2px -2px 0 #000,
+    -2px  2px 0 #000,
+     2px  2px 0 #000,
+     3px  0px 1px rgba(255, 0, 80, 0.5),
+    -3px  0px 1px rgba(0, 255, 255, 0.5);
+  z-index: 2;
+}
+
+.vhs-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.25) 3px,
+    rgba(0, 0, 0, 0.25) 4px
+  );
+  pointer-events: none;
+  z-index: 3;
+}
+
+.vhs-nav.vhs-screen {
+  position: relative;
+  height: auto;
+  background-color: #0000cc;
+}
+
+.vhs-nav .vhs-text.MuiButton-root {
+  font-family: 'VCR OSD Mono', monospace;
+  color: #ffffff;
+}
+main {
+  --rainbow1: #ffd20e;
+  --rainbow2: #e5bc08;
+  --rainbow3: #ec8401;
+  --rainbow4: #e65c04;
+  --rainbow5: #e52e06;
+  --rainbow6: #de006b;
+  --rainbow7: #ca039e;
+  --rainbow8: #a203cb;
+  --rainbow9: #6d01c9;
+  --rainbow10: #22008f;
+  --rainbow11: #062f9a;
+  --rainbow12: #0045ac;
+  --rainbow13: #007db2;
+  --rainbow14: #00b8d9;
+
+  --number-of-colors: 14;
+  --stop-size: calc(100vh / var(--number-of-colors));
+
+  min-height: calc(100vh - 68px);
+  background: linear-gradient(
+    to bottom,
+    var(--rainbow1) var(--stop-size),
+    var(--rainbow2) var(--stop-size) calc(var(--stop-size) * 2),
+    var(--rainbow3) calc(var(--stop-size) * 2) calc(var(--stop-size) * 3),
+    var(--rainbow4) calc(var(--stop-size) * 3) calc(var(--stop-size) * 4),
+    var(--rainbow5) calc(var(--stop-size) * 4) calc(var(--stop-size) * 5),
+    var(--rainbow6) calc(var(--stop-size) * 5) calc(var(--stop-size) * 6),
+    var(--rainbow7) calc(var(--stop-size) * 6) calc(var(--stop-size) * 7),
+    var(--rainbow8) calc(var(--stop-size) * 7) calc(var(--stop-size) * 8),
+    var(--rainbow9) calc(var(--stop-size) * 8) calc(var(--stop-size) * 9),
+    var(--rainbow10) calc(var(--stop-size) * 9) calc(var(--stop-size) * 10),
+    var(--rainbow11) calc(var(--stop-size) * 10) calc(var(--stop-size) * 11),
+    var(--rainbow12) calc(var(--stop-size) * 11) calc(var(--stop-size) * 12),
+    var(--rainbow13) calc(var(--stop-size) * 12) calc(var(--stop-size) * 13),
+    var(--rainbow14) calc(var(--stop-size) * 13) calc(var(--stop-size) * 14)
+  );
+  background-attachment: fixed;
+}

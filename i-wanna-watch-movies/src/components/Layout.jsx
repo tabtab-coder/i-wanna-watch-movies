@@ -20,14 +20,15 @@ const links = [
 const Layout = () => (
   <ThemeProvider theme={theme}>
     <CssBaseline />
-    <AppBar position="static" color="secondary">
+    <AppBar position="static" elevation={0} className="vhs-screen vhs-nav">
         <Box sx={{ flexGrow: 1, display: { xs: 'flex', md: 'flex' }, justifyContent: 'center' }}>
           {links.map(({to, label}) => (
             <Button
               key={to}
               to={to}
               component={NavLink}
-              sx={{ my: 2, color: 'white', display: 'block', '&.active': { fontWeight: 700, backgroundColor: 'purple'  } }}
+              className="vhs-text"
+              sx={{ my: 2, mx: 1, fontSize: '1.5rem', display: 'block', '&.active': { backgroundColor: 'rgba(255,255,255,0.15)' } }}
             >
               {label}
             </Button>

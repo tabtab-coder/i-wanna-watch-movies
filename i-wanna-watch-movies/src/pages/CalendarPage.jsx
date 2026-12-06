@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { EventCalendar } from '@mui/x-scheduler/event-calendar';
+import TextField from '@mui/material/TextField';
 
 const DEFAULT_RUNTIME_MINUTES = 30
 
@@ -66,7 +67,8 @@ export const CalendarPage = () => {
   if (error) return <p>Couldn't load showtimes: {error.message}</p>
 
   return (
-    <div style={{ height: 'calc(100vh - 68px)', width: '100%' }}>
+    <div style={{ height: 'calc(100vh - 68px)', width: '100%', background: 'rgba(255,255,255,0.35)' }}>
+      <TextField/>
       <EventCalendar
         events={newEvents}
         resources={resources}

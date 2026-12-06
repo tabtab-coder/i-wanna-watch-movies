@@ -13,8 +13,14 @@ export const TheaterAccordion = ({theaters, filmsByTheater}) => {
   // const id = React.useId();
   return (
     theaters.map(theater => (
-      <Accordion key={theater.id}>
+      <Accordion key={theater.id}     
+      >
         <AccordionSummary
+        sx={{
+        bgcolor: theater.color,
+        color: (theme) => theme.palette.getContrastText(theater.color),
+        '& .MuiAccordionSummary-expandIconWrapper': { color: 'inherit' },
+      }}
           expandIcon={<ExpandMoreIcon />}
           aria-controls={`${theater.id}-panel-content`}
           id={`${theater.id}-panel-header`}
