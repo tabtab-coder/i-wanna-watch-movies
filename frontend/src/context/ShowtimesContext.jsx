@@ -8,18 +8,18 @@ export const ShowtimesProvider = ({ children }) => {
   const [error, setError] = useState(null)
 
   const load = useCallback(async () => {
-    console.log('[showtimes] fetching…')
+    // console.log('[showtimes] fetching…')
     setLoading(true)
     setError(null)
     try {
       const res = await fetch('http://localhost:3001/api/listings')
-      console.log('[showtimes] response', res.status, res.url)
+      // console.log('[showtimes] response', res.status, res.url)
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       const data = await res.json()
-      console.log('[showtimes] received', data.length, 'rows; first:', data[0])
+      // console.log('[showtimes] received', data.length, 'rows; first:', data[0])
       setShowtimes(data)
     } catch (e) {
-      console.error('[showtimes] failed', e)
+      // console.error('[showtimes] failed', e)
       setError(e)
     } finally {
       setLoading(false)
@@ -30,7 +30,7 @@ export const ShowtimesProvider = ({ children }) => {
 
   // logs the provider's state after every change
   useEffect(() => {
-    console.log('[showtimes] state', { loading, error, count: showtimes.length })
+    // console.log('[showtimes] state', { loading, error, count: showtimes.length })
   }, [showtimes, loading, error])
 
   return (

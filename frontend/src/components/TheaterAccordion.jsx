@@ -8,8 +8,8 @@ import TheatersIcon from '@mui/icons-material/Theaters';
 
 export const TheaterAccordion = ({theaters, filmsByTheater}) => {
 
-  console.log(theaters)
-  console.log(filmsByTheater)
+  // console.log(theaters)
+  // console.log(filmsByTheater)
   // const id = React.useId();
   return (
     theaters.map(theater => (

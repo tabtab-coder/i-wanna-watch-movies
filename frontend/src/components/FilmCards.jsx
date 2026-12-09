@@ -2,7 +2,7 @@ import { Box, Card, CardMedia, CardContent, Typography, Tooltip, Chip } from '@m
 import ThumbsUpDownIcon from '@mui/icons-material/ThumbsUpDown';
 
   const FilmCard = ({ film }) => {
-    console.log(film)
+    // console.log(film)
     return (
       <Card sx={{ position: 'relative' }}>
         <CardMedia

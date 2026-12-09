@@ -17,7 +17,7 @@ function App() {
         <Route index element={<CalendarPage />} />
         <Route path="films" element={<FilmsPage />} />
         <Route path="theaters" element={<TheatersPage />} />
-        <Route path="import" element={<ImportPage />} />
+        {/* <Route path="import" element={<ImportPage />} /> */}
       </Route>
     </Routes>
     </>

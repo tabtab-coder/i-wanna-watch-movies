@@ -14,7 +14,8 @@ const links = [
   {to: '/', label: 'Calendar'}, 
   {to: 'films', label: 'Films'}, 
   {to: 'theaters', label: 'Theaters'},
-  {to: 'import', label: 'Import'}]
+  // {to: 'import', label: 'Import'}
+]
 
 
 const Layout = () => (

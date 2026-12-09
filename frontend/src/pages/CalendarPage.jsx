@@ -10,7 +10,7 @@ const HEX_TO_PALETTE = {
 }
 
 const endTimeCalculator = (showDate, showTime, film) => {
-  console.log(film)
+  // console.log(film)
   const runtime = film.runtime && film.runtime >= 40 ? film.runtime : DEFAULT_RUNTIME_MINUTES
   const start = new Date(`${showDate}T${showTime}`)
   const end = new Date(start)
@@ -32,7 +32,7 @@ export const CalendarPage = () => {
         const result = await response.json()
         // if (!ignore) 
         setShowtimes(result)
-        console.log(result)
+        // console.log(result)
       }catch (error){
         // if (!ignore) setError(e)
         throw new Error(`HTTP error: ${error}`);

@@ -10,12 +10,12 @@ export const ImportPage = () => {
 
   const { showtimes, loading, error } = useShowtimes();
   const showtimeFilms = [...new Map(showtimes.map(s => [s.film.id, s.film.title])).values()]
-  console.log(showtimeFilms)
+  // console.log(showtimeFilms)
 
 
   const importedFilmNames = rows.map(e => e.Name)
   const availableWatchlist = importedFilmNames.filter(f => showtimeFilms.includes(f))
-  console.log(availableWatchlist)
+  // console.log(availableWatchlist)
 
   const onDrop = (accepted) => {
     const file = accepted[0];
@@ -25,8 +25,8 @@ export const ImportPage = () => {
       header: true,
       skipEmptyLines: true,
       complete: ({data, errors}) => {
-        console.log(data)
-        console.log(data.map(e => e.Name))
+        // console.log(data)
+        // console.log(data.map(e => e.Name))
         setRows(data);
         setParseErrors(errors);
       },

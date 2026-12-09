@@ -12,7 +12,7 @@ export const FilmSearchBar = ({query, setQuery}) => {
   const [searchValue, setSearchValue] = useState(null);
 
   const toggle = (name) => { 
-    console.log(name)
+    // console.log(name)
     if (searchValue == name){
       setSearchValue(null);
       setQuery('');
