@@ -1,11 +1,3 @@
-// Theatres decorate listings with series names, guests, formats and other
-// extras ("Drunken Cinema: DIE HARD (1988) - Presented on 35mm!"). This strips
-// that down to the film title(s) so the same film matches across theatres.
-// cleanTitle() returns an array of { title, year } because double bills
-// ("A + B") are two films. year is null when the listing doesn't give one.
-
-// Series / programme labels that come before a colon. Matched against the
-// whole prefix, case-insensitively. Add to this when a new one shows up.
 const SERIES_PREFIXES = [
   'double feature',
   'community curation',
@@ -26,24 +18,18 @@ const SERIES_PREFIXES = [
   'viola desmond day',
 ]
 
-// Listings that aren't films at all. Matched against the cleaned title,
-// case-insensitively; cleanTitle() returns no films for them.
 const NOT_FILMS = [
   'the saturday morning all-you-can-eat cereal cartoon party',
 ]
 
-// A prefix containing one of these words is a programme, not part of a title
 const SERIES_WORDS = /\b(fest|festival|presents|event|cinema|classics|series|screening|double feature)\b/i
 
-// Text after a colon or a spaced dash that describes the screening, not the film
 const EXTRA_INFO =
   /\b(anniversary|anniverary|restoration|premiere|presented on|35mm|70mm|4k|live in concert|experience|marathon|episodes?|season \d|in attendance|q&a|screening|edition)\b|!$/i
 
-// Parenthetical notes that are never part of a title
 const EXTRA_PARENS =
   /\((?:[^()]*(?:\b(?:shorts|gala|dubbed|subtitled|subtitles|virtual|edition|35mm|4k)\b|w\/e\.s\.t\.)[^()]*)\)/gi
 
-// Real titles containing " with " followed by a capital letter
 const WITH_IN_TITLE = /\b(dances with wolves|fire walk with me|two weeks with love|in bed with madonna)\b/i
 
 const SMALL_WORDS = new Set([
