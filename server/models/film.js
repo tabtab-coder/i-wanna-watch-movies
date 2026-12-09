@@ -34,6 +34,9 @@ Film.init(
     tmdb_id: { 
       type: DataTypes.INTEGER,
     },
+    vote_count: {
+      type: DataTypes.INTEGER,
+    }
   },
   {
     sequelize,

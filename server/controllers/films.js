@@ -23,10 +23,10 @@ router.get('/', async (req, res) => {
   res.json(films)
 })
 
-router.get('/', async (req, res) => {
-  const films = await Film.findAll({ order: [['title', 'ASC']] })
-  res.json(films)
-})
+// router.get('/', async (req, res) => {
+//   const films = await Film.findAll({ order: [['title', 'ASC']] })
+//   res.json(films)
+// })
 
 router.post('/', async (req, res) => {
   try {
@@ -46,6 +46,13 @@ const filmFinder = async (req, res, next) => {
   }
   next()
 }
+
+// film by theater
+// router.get('/', async () => {
+
+// })
+
+// film by time range?
 
 
 

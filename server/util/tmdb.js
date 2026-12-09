@@ -24,11 +24,13 @@ const searchFilm = async (title, year) => {
   const movieDetails = await tmdbGetMovie(`/movie/${movie.id}`)
   // const details = await tmdbGetDetails('/movie/', movie.id)
   return {
-    score: movie.vote_count ? movie.vote_average : null,
+    tmdb_id: movie.id,
     posterUrl: movie.poster_path ? `${IMAGE_BASE_URL}w500${movie.poster_path}` : null,
-    popularity : movieDetails.popularity,
     runtime: movieDetails.runtime,
-    tmdb_id: movie.id
+    score: movie.vote_count ? movie.vote_average : null,
+    popularity : movieDetails.popularity,
+    vote_average: movie.vote_average,
+    vote_count: movie.vote_count,
   }
 }
 

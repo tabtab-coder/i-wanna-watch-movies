@@ -1,11 +1,10 @@
-// Manual check for util/tmdb.js. Run from server/: node scripts/try-tmdb.js
 const { searchFilm } = require('../util/tmdb')
 
 const cases = [
   ['Black Swan', 2010],
   ['Black Swan', null],
   ['Nosferatu', 2024],
-  ['48 Hour Film Project', null],
+  ['The Cabinet of Dr. Caligari', null],
 ]
 
 const main = async () => {

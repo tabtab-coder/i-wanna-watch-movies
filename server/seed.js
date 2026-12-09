@@ -4,7 +4,6 @@ const { fn, col, where } = require('sequelize')
 const { sequelize, connectToDatabase } = require('./util/db')
 const { Theater, Film, Listing, Showtime } = require('./models')
 const { cleanTitle } = require('./util/cleanTitle')
-const { searchFilm } = require('./util/tmdb')
 
 const parseTime = (text) => {
   const match = text.trim().match(/^(\d{1,2})(?::(\d{2}))?\s*([ap])m$/i)
@@ -18,7 +17,6 @@ const groupByFilm = (days) => {
   const films = new Map()
   for (const [date, day] of Object.entries(days)) {
     for (const movie of day.movies) {
-      // One listing can be several films ("A + B" double bills)
       const titles = cleanTitle(movie.movie)
       for (const { title, year } of titles) {
         const key = title.toLowerCase()
@@ -34,7 +32,6 @@ const groupByFilm = (days) => {
         }
         const film = films.get(key)
         film.year = film.year || year
-        // A double bill's director field can't be attributed to either film
         if (titles.length === 1) film.director = film.director || movie.director || null
         ;(movie.programme_types || []).forEach((type) => film.programmeTypes.add(type))
 
@@ -60,26 +57,6 @@ const findOrCreateFilm = async ({ title, director, year }, transaction) => {
   if (!film.year && year) updates.year = year
   if (Object.keys(updates).length) await film.update(updates, { transaction })
   return film
-}
-
-// Runs after the imports, outside their transactions, so a TMDB failure
-// can't roll back a theater's listings.
-const fetchMissingTmdbData = async () => {
-  // const films = await Film.findAll({ where: { score: null, posterUrl: null } })
-  const films = await Film.findAll({ where: { runtime: null } })
-  let matched = 0
-  for (const film of films) {
-    try {
-      const match = await searchFilm(film.title, film.year)
-      if (match) {
-        await film.update(match)
-        matched += 1
-      }
-    } catch (error) {
-      console.log(`TMDB lookup failed for "${film.title}": ${error.message}`)
-    }
-  }
-  console.log(`TMDB: matched ${matched} of ${films.length} films`)
 }
 
 const importTheater = async (name, days) => {
@@ -123,7 +100,6 @@ const main = async () => {
       await importTheater(name, days)
     }
   }
-  await fetchMissingTmdbData()
   await sequelize.close()
 }
 
