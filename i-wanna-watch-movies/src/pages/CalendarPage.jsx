@@ -68,7 +68,6 @@ export const CalendarPage = () => {
 
   return (
     <div style={{ height: 'calc(100vh - 68px)', width: '100%', background: 'rgba(255,255,255,0.35)' }}>
-      <TextField/>
       <EventCalendar
         events={newEvents}
         resources={resources}
@@ -76,6 +75,9 @@ export const CalendarPage = () => {
         readOnly
         viewConfig={{ week: { startTime: 7, endTime: 24 } }}
         defaultPreferences={{ isSidePanelOpen: false }}
+        sx={{
+          '& .MuiEventCalendar-dayTimeGridAllDayEventsCell': {backgroundColor: 'transparent',}
+        }}
       />
     </div>
   );
