@@ -1,0 +1,925 @@
+{
+  "Revue Cinema": {
+    "2026-11-05": {
+      "label": "Thu, Nov 5, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "The Perfect Date: V FOR VENDETTA - 20th Anniversary Screening!",
+          "director": "James McTeigue",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-perfect-date-v-for-vendetta-20th-anniversary-screening/"
+        }
+      ]
+    },
+    "2026-11-06": {
+      "label": "Fri, Nov 6, 2026",
+      "movies": [
+        {
+          "movie": "Revue Event: Island of Listeners: BEHIND EVERY DOOR Screening and Artist Talk with Rachel Gray and Kim Kilpatrick",
+          "director": "Rachel Gray and Kim Kilpatrick",
+          "showtimes": [
+            "6:45pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-island-of-listeners-behind-every-door-screening-and-artist-talk-with-rachel-gray-and-kim-kilpatrick/"
+        },
+        {
+          "movie": "Revue Event: ERASER (1996) - Presented on 35mm!",
+          "director": "Chuck Russell",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-eraser-1996-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-11-07": {
+      "label": "Sat, Nov 7, 2026",
+      "movies": [
+        {
+          "movie": "Zapruder Films: NIRVANNA THE BAND THE SHOW - Season 1 (episodes 1 - 4) With Special Guests In Attendance!",
+          "director": "Matt Johnson",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/zapruder-films-nirvanna-the-band-the-show-season-1-episodes-1-4-with-special-guests-in-attendance/"
+        },
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Rental Event: Minnow Magazine: Understanding Myself as an Amphibian - Toronto Theatrical Premiere!",
+          "director": "May Matchim",
+          "showtimes": [
+            "8pm"
+          ],
+          "url": "https://revuecinema.ca/films/rental-event-minnow-magazine-understanding-myself-as-an-amphibian-toronto-theatrical-premiere/"
+        }
+      ]
+    },
+    "2026-11-08": {
+      "label": "Sun, Nov 8, 2026",
+      "movies": [
+        {
+          "movie": "REVUE FILM SOCIETY ANNUAL PUBLIC MEETING (Virtual)",
+          "director": "n/a",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-film-society-annual-general-meeting/"
+        },
+        {
+          "movie": "Zapruder Films: NIRVANNA THE BAND THE SHOW - Season 1 (Episodes 5 - 8) With Special Guests In Attendance!",
+          "director": "Matt Johnson",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/zapruder-films-nirvanna-the-band-the-show-season-1-episodes-5-8-with-special-guests-in-attendance/"
+        },
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Don't Be So Political: UMBERTO D. (1952)",
+          "director": "Vittorio De Sica",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/dont-be-so-political-umberto-d-1952/"
+        }
+      ]
+    },
+    "2026-11-09": {
+      "label": "Mon, Nov 9, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Revue Event: CASINO ROYALE (2006) - New 4K Restoration!",
+          "director": "Martin Campbell",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-casino-royale-2006-new-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-10": {
+      "label": "Tue, Nov 10, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "The Black Nerds: BLACK ZOMBIE (2026)",
+          "director": "Maya Annik Bedward",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-black-nerds-black-zombie-2026/"
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Psych-Out Cinema:  TRAINSPOTTING (1996) - New 4K Restoration!",
+          "director": "Danny Boyle",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/psych-out-cinema-trainspotting-1996-new-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Stompbox: SCREAM OF MY BLOOD: A GOGOL BORDELLO STORY",
+          "director": "Eric Weinrib",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/stompbox-scream-of-my-blood-a-gogol-bordello-story/"
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "Zapruder Films: NIRVANNA THE BAND THE SHOW - Season 2 (episodes 1 - 4) - With Special Guests In Attendance!",
+          "director": "Matt Johnson",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/zapruder-films-nirvanna-the-band-the-show-season-2-episodes-1-4/"
+        },
+        {
+          "movie": "Drunken Cinema: FRIDAY THE 13TH (2009) - Presented on 35mm!",
+          "director": "Marcus Nispel",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/drunken-cinema-friday-the-13th-2009-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "Zapruder Films: NIRVANNA THE BAND THE SHOW - Season 2 (Episodes 5-8) - With Special Guests In Attendance!",
+          "director": "Matt Johnson",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/zapruder-films-nirvanna-the-band-the-show-season-2-episodes-5-8-with-special-guests-in-attendance/"
+        },
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "Destination Love: DAYS OF BEING WILD (1990) - New 4K Restoration!",
+          "director": "Wong Kar-Wai",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/destination-love-days-of-being-wild-1990-new-4k-restoration/"
+        },
+        {
+          "movie": "Black Belt Cinema: NINJA TERMINATOR - 40th Anniversary Screening!",
+          "director": "Godfrey Ho",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/black-belt-cinema-ninja-terminator-40th-anniversary-screening/"
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "An Extraordinary Filmmaker: Elvira Notari",
+          "director": "Valerio Ciriaci",
+          "showtimes": [
+            "11:30am"
+          ],
+          "url": "https://revuecinema.ca/films/an-extraordinary-filmmaker-elvira-notari/"
+        },
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "The Staff Pick Of The Month: WALK HARD: THE DEWEY COX STORY (2007)",
+          "director": "Jake Kasdan",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-staff-pick-of-the-month-walk-hard-the-dewey-cox-story-2007/"
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "Destination Love: IN THE MOOD FOR LOVE (2000) - New Restoration!",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "6:30pm",
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-in-the-mood-for-love-2000-new-restoration/"
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "(Not-So) Terrible Twos: FINAL DESTINATION 2 (2003)",
+          "director": "David R. Ellis",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/not-so-terrible-twos-final-destination-2-2003/"
+        },
+        {
+          "movie": "Destination Love: 2046",
+          "director": "Wong Kar-Wai",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/destination-love-2046/"
+        }
+      ]
+    },
+    "2026-11-18": {
+      "label": "Wed, Nov 18, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: LALKA",
+          "director": "Maciej Kawalski",
+          "showtimes": [
+            "6pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-lalka/"
+        },
+        {
+          "movie": "Destination Love: CHUNGKING EXPRESS (1994) - 4K Restoration!",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/chungking-express-1994-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: The Passenger Andrzej Munk (Pasau017cer Andrzej Munk)",
+          "director": "Michal Bielawski",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-the-passenger-andrzej-munk-pasazer-andrzej-munk/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: Dzieu0144 Dziecka ksiu0119dza Jana Kaczkowskiego",
+          "director": "Artur Wierzbicki",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-dzien-dziecka-ksiedza-jana-kaczkowskiego/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: OUR REVOLUTION (Nasza rewolucja)",
+          "director": "Piotr Domalewski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-our-revolution-nasza-rewolucja/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: ERUPCIA",
+          "director": "Pete Ohs",
+          "showtimes": [
+            "9pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-erupcia/"
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: DOUBLE TROUBLE  (Kumotry)",
+          "director": "Emilia Sniegoska",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-double-trouble-kumotry/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: HEEL (Dobry chu0142opiec)",
+          "director": "Jan Komasa",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-heel-dobry-chlopiec/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: LALKA",
+          "director": "Maciej Kawalski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-lalka/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: HOT SPOT",
+          "director": "Agnieszka Smoczynska",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-hot-spot/"
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "CLOSED FOR PRIVATE RENTAL",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "1pm"
+          ],
+          "url": "https://revuecinema.ca/films/closed-for-private-rental/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: PICASSO'S MERMAID (Syrenka Picassa)",
+          "director": "Janusz Zaorski",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-picassos-mermaid-syrenka-picassa/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: FATHERLAND (Ojczyzna)",
+          "director": "Pawel Pawlikowski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-fatherland-ojczyzna/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: TELL ME WHAT YOU FEEL (Powiedz mi, co czujesz)",
+          "director": "Lukasz Ronduda",
+          "showtimes": [
+            "9pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-tell-me-what-you-feel-powiedz-mi-co-czujesz/"
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: PSOTY",
+          "director": "Kacper Lisowski",
+          "showtimes": [
+            "12pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-psoty/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: WILD WILD EAST (Dziki, dziki wschu00f3d)",
+          "director": "Jan Holoubek",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-wild-wild-east-dziki-dziki-wschod/"
+        },
+        {
+          "movie": "EKRAN Toronto Film Festival: THROUGH THE WALL (Przez u015bcianu0119)",
+          "director": "Maciej Sobieszczanski",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-film-festival-through-the-wall-przez-sciane/"
+        },
+        {
+          "movie": "EKRAN Toronto Polish Film Festival: THE CAULIFLOWER OF DESTINY (Kalafior przeznaczenia)",
+          "director": "Anna Urbanczyk",
+          "showtimes": [
+            "9pm"
+          ],
+          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-the-cauliflower-of-destiny-kalafior-przeznaczenia/"
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "Revue Event: THE TWILIGHT SAGA: NEW MOON (2009)",
+          "director": "Chris Weitz",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-the-twilight-saga-new-moon/"
+        },
+        {
+          "movie": "When Animals Attack: THE EDGE (1997) - Presented on 35mm!",
+          "director": "Lee Tamahori",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/when-animals-attack-the-edge-1997-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "Hold Up: REALITY BITES (1994)",
+          "director": "Ben Stiller",
+          "showtimes": [
+            "6:45pm"
+          ],
+          "url": "https://revuecinema.ca/films/hold-up-reality-bites-1994/"
+        }
+      ]
+    },
+    "2026-11-25": {
+      "label": "Wed, Nov 25, 2026",
+      "movies": [
+        {
+          "movie": "Paid In Sweat: FIGHT CLUB (1999) - 4K Restoration!",
+          "director": "David Fincher",
+          "showtimes": [
+            "6:15pm"
+          ],
+          "url": "https://revuecinema.ca/films/paid-in-sweat-fight-club-1999-4k-restoration/"
+        },
+        {
+          "movie": "Revue Event: BEGOTTEN (1991) - New 4K Restoration!",
+          "director": "E. Elias Merhige",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-begotten-1991-new-4k-restoration/"
+        }
+      ]
+    },
+    "2026-11-26": {
+      "label": "Thu, Nov 26, 2026",
+      "movies": [
+        {
+          "movie": "Designing The Movies: GILDA (1946) - New 4K Restoration!",
+          "director": "Charles Vidor",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/designing-the-movies-gilda-1946-new-4k-restoration/"
+        },
+        {
+          "movie": "Nightmare Alley: PULSE - 25th Anniversary Screening!",
+          "director": "Kiyoshi Kurosawa",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/nightmare-alley-pulse-25th-anniversary-screening/"
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Neon Dreams: CRASH (1996) - Presented on 35mm!",
+          "director": "David Cronenberg",
+          "showtimes": [
+            "6:30pm",
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/neon-dreams-crash-1996-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "Anime At The Revue: COCOON: ONE SUMMER OF GIRLHOOD",
+          "director": "Yukimitsu Ina",
+          "showtimes": [
+            "1:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/anime-at-the-revue-cocoon-one-summer-of-childhood/"
+        },
+        {
+          "movie": "Throwback Cinema: THE NIGHTMARE BEFORE CHRISTMAS",
+          "director": "Henry Selick",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/throwback-cinema-the-nightmare-before-christmas/"
+        },
+        {
+          "movie": "Dumpster Raccoon: BATMAN (1966) and MEXICAN BATWOMAN DOUBLE BILL!",
+          "director": "Leslie H. Martinson",
+          "showtimes": [
+            "7pm",
+            "9:40pm"
+          ],
+          "url": "https://revuecinema.ca/films/dumpster-raccoon-batman-66-and-mexican-batwoman-double-bill/"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "CLOSED FOR PRIVATE RENTAL",
+          "director": "Wong Kar-wai",
+          "showtimes": [
+            "1pm"
+          ],
+          "url": "https://revuecinema.ca/films/closed-for-private-rental/"
+        },
+        {
+          "movie": "Silent Revue: HE WHO GETS SLAPPED (1924)",
+          "director": "Victor Sjöström",
+          "showtimes": [
+            "4pm"
+          ],
+          "url": "https://revuecinema.ca/films/silent-revue-he-who-gets-slapped-1924/"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "label": "Mon, Nov 30, 2026",
+      "movies": [
+        {
+          "movie": "Revue Event: HEATED RIVALRY Marathon!",
+          "director": "Jacob Tierney",
+          "showtimes": [
+            "6:15pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-heated-rivalry-marathon/"
+        }
+      ]
+    },
+    "2026-12-01": {
+      "label": "Tue, Dec 1, 2026",
+      "movies": [
+        {
+          "movie": "Revue Event: THE FIN (2026) - Toronto Theatrical Premiere with director  Park Sye-young in attendance!",
+          "director": "Park Sye-young",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/revue-event-the-fin-2026-toronto-theatrical-premiere-with-director-park-sye-young-in-attendance/"
+        },
+        {
+          "movie": "35 on 35: THE RAPTURE (1991) - Presented on 35mm!",
+          "director": "Michael Tolkin",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/35-on-35-the-rapture-1991-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-12-02": {
+      "label": "Wed, Dec 2, 2026",
+      "movies": [
+        {
+          "movie": "X-Mas Horror Classics: GREMLINS (1984)",
+          "director": "Joe Dante",
+          "showtimes": [
+            "6:45pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-gremlins-40th-anniversary-screening/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: BLACK CHRISTMAS (1974) - Presented on New 35mm Print!",
+          "director": "Bob Clark",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/"
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "X-Mas Horror Classics: NIGHT OF THE COMET - Presented on 35mm!",
+          "director": "Thom Eberhardt",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/night-of-the-comet/"
+        }
+      ]
+    },
+    "2026-12-04": {
+      "label": "Fri, Dec 4, 2026",
+      "movies": [
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "3pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        },
+        {
+          "movie": "Drunken Cinema: DIE HARD (1988)  - Presented on 35mm!",
+          "director": "John McTiernan",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/drunken-cinema-die-hard-1988/"
+        }
+      ]
+    },
+    "2026-12-05": {
+      "label": "Sat, Dec 5, 2026",
+      "movies": [
+        {
+          "movie": "Christmas Classics: HOME ALONE (1990)",
+          "director": "Chris Columbus",
+          "showtimes": [
+            "12:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/christmas-classics-home-alone-1990/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: BLACK CHRISTMAS (1974) - Presented on New 35mm Print!",
+          "director": "Bob Clark",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/"
+        },
+        {
+          "movie": "Drunken Cinema: DIE HARD (1988)  - Presented on 35mm!",
+          "director": "John McTiernan",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/drunken-cinema-die-hard-1988/"
+        }
+      ]
+    },
+    "2026-12-06": {
+      "label": "Sun, Dec 6, 2026",
+      "movies": [
+        {
+          "movie": "48 Hour Film Project - Toronto",
+          "director": "Various",
+          "showtimes": [
+            "3pm"
+          ],
+          "url": "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: BLACK CHRISTMAS (1974) - Presented on New 35mm Print!",
+          "director": "Bob Clark",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/"
+        },
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        }
+      ]
+    },
+    "2026-12-07": {
+      "label": "Mon, Dec 7, 2026",
+      "movies": [
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "3:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        },
+        {
+          "movie": "Anime At The Revue: TOKYO GODFATHERS (2003)",
+          "director": "Satoshi Kon",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003/"
+        },
+        {
+          "movie": "Stompbox: WELCOME SPACE BROTHERS - Toronto Theatrical Premiere!",
+          "director": "Jodi Wille",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/stompbox-welcome-space-brothers-toronto-theatrical-premiere-2/"
+        }
+      ]
+    },
+    "2026-12-08": {
+      "label": "Tue, Dec 8, 2026",
+      "movies": [
+        {
+          "movie": "GODZILLA MINUS ZERO",
+          "director": "Takashi Yamazaki",
+          "showtimes": [
+            "6:15pm"
+          ],
+          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
+        },
+        {
+          "movie": "Anime At The Revue: TOKYO GODFATHERS (2003)",
+          "director": "Satoshi Kon",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003/"
+        }
+      ]
+    },
+    "2026-12-09": {
+      "label": "Wed, Dec 9, 2026",
+      "movies": [
+        {
+          "movie": "St. Joseph's Health Centre Holiday Fundraiser Screening: ELF (2003)",
+          "director": "Jon Favreau",
+          "showtimes": [
+            "6:45pm"
+          ],
+          "url": "https://revuecinema.ca/films/st-josephs-health-centre-holiday-fundraiser-screening-elf-2003/"
+        },
+        {
+          "movie": "When Animals Attacks: THE REVENANT (2015)",
+          "director": "Alejandro G. Iñárritu",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/when-animals-attacks-the-revenant-2015/"
+        }
+      ]
+    },
+    "2026-12-10": {
+      "label": "Thu, Dec 10, 2026",
+      "movies": [
+        {
+          "movie": "Designing The Movies: IN BRUGES (2008)",
+          "director": "Martin McDonagh",
+          "showtimes": [
+            "6:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/designing-the-movies-in-bruges-2008/"
+        },
+        {
+          "movie": "X-Mas Horror Classics: TO ALL A GOODNIGHT (1980)",
+          "director": "David Hess",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/x-mas-horror-classics-to-all-a-goodnight-1980/"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "label": "Fri, Dec 11, 2026",
+      "movies": [
+        {
+          "movie": "Christmas Classics: ERNEST SAVES CHRISTMAS (1988) - Presented on 35mm!",
+          "director": "John Cherry",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/christmas-classics-ernest-saves-christmas-1988-presented-on-35mm/"
+        },
+        {
+          "movie": "Neon Dreams: MICHAEL CLAYTON (2007)",
+          "director": "Tony Gilroy",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/neon-dreams-michael-clayton-2007/"
+        }
+      ]
+    },
+    "2026-12-12": {
+      "label": "Sat, Dec 12, 2026",
+      "movies": [
+        {
+          "movie": "Stompbox: THE SATURDAY MORNING ALL-YOU-CAN-EAT CEREAL CARTOON PARTY (CHRISTMAS EDITION)",
+          "director": "n/a",
+          "showtimes": [
+            "10am"
+          ],
+          "url": "https://revuecinema.ca/films/stompbox-the-saturday-morning-all-you-can-eat-cereal-cartoon-party-christmas-edition/"
+        },
+        {
+          "movie": "Throwback Cinema: HOOK (1991) - 4K Restoration!",
+          "director": "Steven Spielberg",
+          "showtimes": [
+            "3pm"
+          ],
+          "url": "https://revuecinema.ca/films/throwback-cinema-hook-1991-4k-restoration/"
+        },
+        {
+          "movie": "Christmas Classics: ERNEST SAVES CHRISTMAS (1988) - Presented on 35mm!",
+          "director": "John Cherry",
+          "showtimes": [
+            "7pm"
+          ],
+          "url": "https://revuecinema.ca/films/christmas-classics-ernest-saves-christmas-1988-presented-on-35mm/"
+        },
+        {
+          "movie": "Dumpster Raccoon: LES MISERABLES SINGALONG AND OPEN STAGE HOLIDAY SPECTACULAR",
+          "director": "Tom Hooper",
+          "showtimes": [
+            "9:30pm"
+          ],
+          "url": "https://revuecinema.ca/films/dumpster-raccoon-les-miserables-singalong-and-open-stage-holiday-spectacular/"
+        }
+      ]
+    }
+  }
+}
