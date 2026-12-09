@@ -7,6 +7,10 @@ app.use(cors({
   origin: 'http://localhost:5173'
 }));
 
+app.use((req, res, next) => {
+  if (req.method === 'GET' || req.method === 'HEAD') return next()
+  res.status(405).json({ error: 'This API is read-only' })
+})
 
 const { PORT } = require('./util/config')
 const { sequelize, connectToDatabase } = require('./util/db')
