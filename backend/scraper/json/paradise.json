@@ -1,0 +1,640 @@
+{
+  "Paradise Theatre": {
+    "2026-11-06": {
+      "label": "Fri, Nov 6, 2026",
+      "movies": [
+        {
+          "movie": "Percocet Jesus: The Cult Screening",
+          "director": "Callum Sheedy, Matthew Simser, Ryan Hammond",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/percocet-jesus-the-cult-screening/"
+        }
+      ]
+    },
+    "2026-11-07": {
+      "label": "Sat, Nov 7, 2026",
+      "movies": [
+        {
+          "movie": "Toronto International Music Video Festival",
+          "director": "",
+          "showtimes": [
+            "11:00 am",
+            "12:00 pm",
+            "5:35 pm",
+            "7:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/toronto-international-music-video-festival/"
+        }
+      ]
+    },
+    "2026-11-08": {
+      "label": "Sun, Nov 8, 2026",
+      "movies": [
+        {
+          "movie": "Toronto International Music Video Festival",
+          "director": "",
+          "showtimes": [
+            "12:00 pm",
+            "2:00 pm",
+            "4:00 pm",
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/toronto-international-music-video-festival/"
+        }
+      ]
+    },
+    "2026-11-09": {
+      "label": "Mon, Nov 9, 2026",
+      "movies": [
+        {
+          "movie": "Kate Nash: Live in Concert",
+          "director": "",
+          "showtimes": [
+            "8:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/kate-nash-live-in-concert/"
+        }
+      ]
+    },
+    "2026-11-11": {
+      "label": "Wed, Nov 11, 2026",
+      "movies": [
+        {
+          "movie": "Primetime",
+          "director": "Lance Oppenheim",
+          "showtimes": [
+            "5:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/primetime/"
+        },
+        {
+          "movie": "Black Swan",
+          "director": "Darren Aronofsky",
+          "showtimes": [
+            "7:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/black-swan/"
+        }
+      ]
+    },
+    "2026-11-12": {
+      "label": "Thu, Nov 12, 2026",
+      "movies": [
+        {
+          "movie": "West End Phoenix: Programme 4",
+          "director": "",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/west-end-phoenix-programme-4/"
+        }
+      ]
+    },
+    "2026-11-13": {
+      "label": "Fri, Nov 13, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "3:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        },
+        {
+          "movie": "Phantom of the Paradise",
+          "director": "Brian De Palma",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/phantom-of-the-paradise-50th-anniversary/"
+        }
+      ]
+    },
+    "2026-11-14": {
+      "label": "Sat, Nov 14, 2026",
+      "movies": [
+        {
+          "movie": "The Lady Vanishes",
+          "director": "Alfred Hitchcock",
+          "showtimes": [
+            "1:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-lady-vanishes/"
+        }
+      ]
+    },
+    "2026-11-15": {
+      "label": "Sun, Nov 15, 2026",
+      "movies": [
+        {
+          "movie": "Gary Topp Double Feature: Nosferatu + The Cabinet of Dr. Caligari feat. Original scores by Nash the Slash!",
+          "director": "",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/programs/gary-topp-double-feature-nosferatu-the-cabinet-of-dr-caligari-feat-original-scores-by-nash-the-slash/"
+        },
+        {
+          "movie": "Community Curation: Bushman",
+          "director": "David Schickele",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bushman/"
+        }
+      ]
+    },
+    "2026-11-16": {
+      "label": "Mon, Nov 16, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "2:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        },
+        {
+          "movie": "Joe Versus the Volcano",
+          "director": "John Patrick Shanley",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/joe-versus-the-volcano/"
+        }
+      ]
+    },
+    "2026-11-17": {
+      "label": "Tue, Nov 17, 2026",
+      "movies": [
+        {
+          "movie": "Bunny Lake Is Missing",
+          "director": "Otto Preminger",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bunny-lake-is-missing/"
+        }
+      ]
+    },
+    "2026-11-19": {
+      "label": "Thu, Nov 19, 2026",
+      "movies": [
+        {
+          "movie": "Good for Nothing",
+          "director": "Sho Miyake",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/good-for-nothing/"
+        },
+        {
+          "movie": "Bay of Angels",
+          "director": "Jacques Demy",
+          "showtimes": [
+            "8:45 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bay-of-angels/"
+        }
+      ]
+    },
+    "2026-11-20": {
+      "label": "Fri, Nov 20, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "3:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        },
+        {
+          "movie": "Picnic at Hanging Rock",
+          "director": "Peter Weir",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/picnic-at-hanging-rock/"
+        },
+        {
+          "movie": "The Rocky Horror Picture Show",
+          "director": "Jim Sharman",
+          "showtimes": [
+            "9:45 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-rocky-horror-picture-show/"
+        }
+      ]
+    },
+    "2026-11-21": {
+      "label": "Sat, Nov 21, 2026",
+      "movies": [
+        {
+          "movie": "La bola negra",
+          "director": "Javier Ambrossi, Javier Calvo",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/la-bola-negra/"
+        }
+      ]
+    },
+    "2026-11-22": {
+      "label": "Sun, Nov 22, 2026",
+      "movies": [
+        {
+          "movie": "The Big Boss",
+          "director": "Lo Wei",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-big-boss/"
+        },
+        {
+          "movie": "A. Rimbaud",
+          "director": "Patrick Wang",
+          "showtimes": [
+            "5:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/a-rimbaud/"
+        },
+        {
+          "movie": "The Vanishing",
+          "director": "George Sluizer",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-vanishing/"
+        }
+      ]
+    },
+    "2026-11-23": {
+      "label": "Mon, Nov 23, 2026",
+      "movies": [
+        {
+          "movie": "M. Butterfly",
+          "director": "David Cronenberg",
+          "showtimes": [
+            "7:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/m-butterfly/"
+        }
+      ]
+    },
+    "2026-11-24": {
+      "label": "Tue, Nov 24, 2026",
+      "movies": [
+        {
+          "movie": "Primetime",
+          "director": "Lance Oppenheim",
+          "showtimes": [
+            "6:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/primetime/"
+        },
+        {
+          "movie": "Gone Girl",
+          "director": "David Fincher",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/gone-girl/"
+        }
+      ]
+    },
+    "2026-11-25": {
+      "label": "Wed, Nov 25, 2026",
+      "movies": [
+        {
+          "movie": "Zi: Toronto Premiere!",
+          "director": "Kogonada",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/zi-toronto-premiere/"
+        },
+        {
+          "movie": "The Last Waltz: 50th Anniversary!",
+          "director": "Martin Scorsese",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-last-waltz-50th-anniversary/"
+        }
+      ]
+    },
+    "2026-11-26": {
+      "label": "Thu, Nov 26, 2026",
+      "movies": [
+        {
+          "movie": "Bleeding Edge Fest: Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage + ee",
+          "director": "Louise Weard",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-castration-movie-chapter-iii-ii-junior-ghosts-premorphic-drift-a-fragmentary-passage/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Crocodile Dose + Ends Meat",
+          "director": "Jason Waters",
+          "showtimes": [
+            "9:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-crocodile-dose/"
+        }
+      ]
+    },
+    "2026-11-27": {
+      "label": "Fri, Nov 27, 2026",
+      "movies": [
+        {
+          "movie": "Bleeding Edge Fest: The Water Is Always Warm + Birdie",
+          "director": "Morgan Krantz",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-the-water-is-always-warm/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Fellas + The Making of the Pee Pee Poo Poo Man",
+          "director": "Matthew Danger Lippman",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-fellas-the-making-of-the-pee-pee-poo-poo-man/"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "label": "Sat, Nov 28, 2026",
+      "movies": [
+        {
+          "movie": "Double Feature: Fugs Film + Nova ’78",
+          "director": "",
+          "showtimes": [
+            "1:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/programs/double-feature-fugs-film-nova-78/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Fast + The Two Year Rule",
+          "director": "Rob Tregenza",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/bleeding-edge-fest-fast/"
+        },
+        {
+          "movie": "Bleeding Edge Fest: Pocket Mirror",
+          "director": "Adrian Murray",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/pocket-mirror/"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "label": "Sun, Nov 29, 2026",
+      "movies": [
+        {
+          "movie": "A. Rimbaud",
+          "director": "Patrick Wang",
+          "showtimes": [
+            "5:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/a-rimbaud/"
+        },
+        {
+          "movie": "Double Feature: Notorious + To Catch a Thief",
+          "director": "",
+          "showtimes": [
+            "1:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/programs/double-feature-notorious-to-catch-a-thief/"
+        },
+        {
+          "movie": "Burning",
+          "director": "Lee Chang-dong",
+          "showtimes": [
+            "9:15 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/burning/"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "label": "Mon, Nov 30, 2026",
+      "movies": [
+        {
+          "movie": "Zi: Toronto Premiere!",
+          "director": "Kogonada",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/zi-toronto-premiere/"
+        },
+        {
+          "movie": "L’Avventura",
+          "director": "Michelangelo Antonioni",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/lavventura/"
+        }
+      ]
+    },
+    "2026-12-03": {
+      "label": "Thu, Dec 3, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-05": {
+      "label": "Sat, Dec 5, 2026",
+      "movies": [
+        {
+          "movie": "The Passions of Carol",
+          "director": "Shaun Costello",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-passions-of-carol/"
+        }
+      ]
+    },
+    "2026-12-06": {
+      "label": "Sun, Dec 6, 2026",
+      "movies": [
+        {
+          "movie": "A. Rimbaud",
+          "director": "Patrick Wang",
+          "showtimes": [
+            "8:45 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/a-rimbaud/"
+        },
+        {
+          "movie": "Pandora’s Box: 4K Restoration!",
+          "director": "G.W. Pabst",
+          "showtimes": [
+            "2:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/pandoras-box-4k-restoration/"
+        },
+        {
+          "movie": "If I Go Will They Miss Me",
+          "director": "Walter Thompson-Hernández",
+          "showtimes": [
+            "6:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/if-i-go-will-they-miss-me/"
+        }
+      ]
+    },
+    "2026-12-08": {
+      "label": "Tue, Dec 8, 2026",
+      "movies": [
+        {
+          "movie": "The Age of Innocence",
+          "director": "Martin Scorsese",
+          "showtimes": [
+            "8:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-age-of-innocence/"
+        }
+      ]
+    },
+    "2026-12-10": {
+      "label": "Thu, Dec 10, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "label": "Fri, Dec 11, 2026",
+      "movies": [
+        {
+          "movie": "The Best Little Whorehouse in Texas",
+          "director": "Colin Higgins",
+          "showtimes": [
+            "7:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/the-best-little-whorehouse-in-texas/"
+        }
+      ]
+    },
+    "2026-12-12": {
+      "label": "Sat, Dec 12, 2026",
+      "movies": [
+        {
+          "movie": "Dan Docimo LIVE!",
+          "director": "",
+          "showtimes": [
+            "7:00 pm",
+            "9:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/dan-docimo-live/"
+        }
+      ]
+    },
+    "2026-12-17": {
+      "label": "Thu, Dec 17, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-23": {
+      "label": "Wed, Dec 23, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2026-12-28": {
+      "label": "Mon, Dec 28, 2026",
+      "movies": [
+        {
+          "movie": "Gate II",
+          "director": "Tibor Takács",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/movies/gate-ii/"
+        }
+      ]
+    },
+    "2026-12-30": {
+      "label": "Wed, Dec 30, 2026",
+      "movies": [
+        {
+          "movie": "The Basement Revue",
+          "director": "",
+          "showtimes": [
+            "9:00 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/the-basement-revue/"
+        }
+      ]
+    },
+    "2027-01-16": {
+      "label": "Sat, Jan 16, 2027",
+      "movies": [
+        {
+          "movie": "Jenny Tian: Ripe",
+          "director": "",
+          "showtimes": [
+            "7:00 pm",
+            "9:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/jenny-tian-ripe/"
+        }
+      ]
+    },
+    "2027-01-17": {
+      "label": "Sun, Jan 17, 2027",
+      "movies": [
+        {
+          "movie": "Sleepaway Camp: The Midnight Mass Experience",
+          "director": "",
+          "showtimes": [
+            "7:30 pm"
+          ],
+          "url": "https://paradiseonbloor.com/special_events/sleepaway-camp-the-midnight-mass-experience/"
+        }
+      ]
+    }
+  }
+}

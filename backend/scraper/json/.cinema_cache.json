@@ -1,0 +1,440 @@
+{
+  "saved_at": "2026-11-07T12:52:00.960256",
+  "cinemas": {
+    "Hot Docs Ted Rogers Cinema": {
+      "2026-11-07": {
+        "label": "Sat, Nov 7, 2026",
+        "movies": [
+          {
+            "movie": "Musk (2026)",
+            "director": "Alex Gibney",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/7/2026&"
+          },
+          {
+            "movie": "Run Terry Run (2025)",
+            "director": "Sean Menard",
+            "showtimes": [
+              "6:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650668~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/7/2026&"
+          },
+          {
+            "movie": "The History of Concrete (2026)",
+            "director": "John Wilson",
+            "showtimes": [
+              "9:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644536~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/7/2026&"
+          }
+        ]
+      },
+      "2026-11-08": {
+        "label": "Sun, Nov 8, 2026",
+        "movies": [
+          {
+            "movie": "NAZA (2026)",
+            "director": "Yuval Abraham, Rachel Szor",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658890~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/8/2026&"
+          },
+          {
+            "movie": "Once Upon a Time in Harlem (2026)",
+            "director": "David Greaves, Liani Greaves, William Greaves",
+            "showtimes": [
+              "3:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650666~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/8/2026&"
+          },
+          {
+            "movie": "Goodfellas (1990)",
+            "director": "Martin Scorsese",
+            "showtimes": [
+              "6:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661663~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/8/2026&"
+          }
+        ]
+      },
+      "2026-11-12": {
+        "label": "Thu, Nov 12, 2026",
+        "movies": [
+          {
+            "movie": "Menopause: Coming in Hot (2025)",
+            "director": "Kate Green",
+            "showtimes": [
+              "7:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658875~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/12/2026&"
+          }
+        ]
+      },
+      "2026-11-13": {
+        "label": "Fri, Nov 13, 2026",
+        "movies": [
+          {
+            "movie": "Il Paese: The Village (2026)",
+            "director": "Shelley Tepperman",
+            "showtimes": [
+              "6:45 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658876~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/13/2026&"
+          },
+          {
+            "movie": "Eraserhead (1977)",
+            "director": "David Lynch",
+            "showtimes": [
+              "9:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661658~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/13/2026&"
+          }
+        ]
+      },
+      "2026-11-14": {
+        "label": "Sat, Nov 14, 2026",
+        "movies": [
+          {
+            "movie": "Musk (2026)",
+            "director": "Alex Gibney",
+            "showtimes": [
+              "4:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/7/2026&"
+          },
+          {
+            "movie": "Run Terry Run (2025)",
+            "director": "Sean Menard",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650668~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/7/2026&"
+          },
+          {
+            "movie": "Gimme Shelter (1970)",
+            "director": "Albert Maysles, David Maysles, Charlotte Zwerin",
+            "showtimes": [
+              "8:45 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658867~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/14/2026&"
+          }
+        ]
+      },
+      "2026-11-15": {
+        "label": "Sun, Nov 15, 2026",
+        "movies": [
+          {
+            "movie": "NAZA (2026)",
+            "director": "Yuval Abraham, Rachel Szor",
+            "showtimes": [
+              "7:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658890~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/8/2026&"
+          },
+          {
+            "movie": "Fly Away Home - 30th Anniversary (1996)",
+            "director": "Carroll Ballard",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658865~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/15/2026&"
+          },
+          {
+            "movie": "Waterwalker - 4K Restoration with Rebecca Mason (1984)",
+            "director": "Bill Mason",
+            "showtimes": [
+              "4:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644522~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/15/2026&"
+          }
+        ]
+      },
+      "2026-11-18": {
+        "label": "Wed, Nov 18, 2026",
+        "movies": [
+          {
+            "movie": "Toronto Animal Services Presents: DogVideoFest",
+            "director": "",
+            "showtimes": [
+              "7:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666115~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/18/2026&"
+          }
+        ]
+      },
+      "2026-11-20": {
+        "label": "Fri, Nov 20, 2026",
+        "movies": [
+          {
+            "movie": "The History of Concrete (2026)",
+            "director": "John Wilson",
+            "showtimes": [
+              "6:45 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644536~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/7/2026&"
+          },
+          {
+            "movie": "Wattstax (1973)",
+            "director": "Mel Stuart",
+            "showtimes": [
+              "9:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/20/2026&"
+          }
+        ]
+      },
+      "2026-11-21": {
+        "label": "Sat, Nov 21, 2026",
+        "movies": [
+          {
+            "movie": "Curious Minds // The Odyssey",
+            "director": "",
+            "showtimes": [
+              "1:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661666~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+          },
+          {
+            "movie": "The Mad Dog of Europe (2026)",
+            "director": "Rubika Shah",
+            "showtimes": [
+              "4:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+          },
+          {
+            "movie": "EPiC: Elvis Presley in Concert (2025)",
+            "director": "Baz Luhrmann",
+            "showtimes": [
+              "7:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=594569~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+          }
+        ]
+      },
+      "2026-11-22": {
+        "label": "Sun, Nov 22, 2026",
+        "movies": [
+          {
+            "movie": "NAZA (2026)",
+            "director": "Yuval Abraham, Rachel Szor",
+            "showtimes": [
+              "6:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658890~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/8/2026&"
+          }
+        ]
+      },
+      "2026-11-27": {
+        "label": "Fri, Nov 27, 2026",
+        "movies": [
+          {
+            "movie": "Everest: The Other Side (2026)",
+            "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
+            "showtimes": [
+              "6:45 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/27/2026&"
+          },
+          {
+            "movie": "Enter the Dragon (1973)",
+            "director": "Robert Clouse",
+            "showtimes": [
+              "9:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661657~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/27/2026&"
+          }
+        ]
+      },
+      "2026-11-28": {
+        "label": "Sat, Nov 28, 2026",
+        "movies": [
+          {
+            "movie": "You Can See Everything (2026)",
+            "director": "Nathan Fielder, Lance Oppenheim",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658881~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+          },
+          {
+            "movie": "Salesman - with Brett Story (1969)",
+            "director": "Albert Maysles, David Maysles, Charlotte Zwerin",
+            "showtimes": [
+              "4:45 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658872~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+          },
+          {
+            "movie": "The Gymnasts of Fisherman Colony (2026)",
+            "director": "Habiba Nosheen",
+            "showtimes": [
+              "7:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658891~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+          }
+        ]
+      },
+      "2026-11-29": {
+        "label": "Sun, Nov 29, 2026",
+        "movies": [
+          {
+            "movie": "Touch of Evil (1958)",
+            "director": "Orson Welles",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661662~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+          },
+          {
+            "movie": "14th (2026)",
+            "director": "Ava DuVernay",
+            "showtimes": [
+              "3:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658874~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+          },
+          {
+            "movie": "Manufactured Landscapes - 20th Anniversary with Edward Burtynsky and Jennifer Baichwal (2006)",
+            "director": "Jennifer Baichwal",
+            "showtimes": [
+              "6:30 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658887~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+          }
+        ]
+      },
+      "2026-12-01": {
+        "label": "Tue, Dec 1, 2026",
+        "movies": [
+          {
+            "movie": "Lindsay Owens on Gouged",
+            "director": "",
+            "showtimes": [
+              "7:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666206~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/1/2026&"
+          }
+        ]
+      },
+      "2026-12-02": {
+        "label": "Wed, Dec 2, 2026",
+        "movies": [
+          {
+            "movie": "Doc Soup: Yo (Love is a Rebellious Bird) (2026)",
+            "director": "Anna Fitch, Banker White",
+            "showtimes": [
+              "7:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=641946~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/2/2026&"
+          }
+        ]
+      },
+      "2026-12-03": {
+        "label": "Thu, Dec 3, 2026",
+        "movies": [
+          {
+            "movie": "Doc Soup: Yo (Love is a Rebellious Bird) (2026)",
+            "director": "Anna Fitch, Banker White",
+            "showtimes": [
+              "10:30 AM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=641946~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/2/2026&"
+          }
+        ]
+      },
+      "2026-12-05": {
+        "label": "Sat, Dec 5, 2026",
+        "movies": [
+          {
+            "movie": "Everest: The Other Side (2026)",
+            "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/27/2026&"
+          },
+          {
+            "movie": "You Can See Everything (2026)",
+            "director": "Nathan Fielder, Lance Oppenheim",
+            "showtimes": [
+              "7:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658881~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/28/2026&"
+          },
+          {
+            "movie": "14th (2026)",
+            "director": "Ava DuVernay",
+            "showtimes": [
+              "4:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658874~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/29/2026&"
+          }
+        ]
+      },
+      "2026-12-06": {
+        "label": "Sun, Dec 6, 2026",
+        "movies": [
+          {
+            "movie": "My Undesirable Friends Part II – Exile with recorded intro by Meryl Streep (2026)",
+            "director": "Julia Loktev, Anna Nemzer",
+            "showtimes": [
+              "12:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=665564~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/6/2026&"
+          },
+          {
+            "movie": "News From Home - 50th Anniverary (1976)",
+            "director": "Chantal Akerman",
+            "showtimes": [
+              "7:15 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=665982~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/6/2026&"
+          }
+        ]
+      },
+      "2026-12-11": {
+        "label": "Fri, Dec 11, 2026",
+        "movies": [
+          {
+            "movie": "You Had to Be There: How the Toronto Godspell Ignited the Comedy Revolution... (2025)",
+            "director": "Nick Davis",
+            "showtimes": [
+              "6:45 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650672~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/11/2026&"
+          }
+        ]
+      },
+      "2026-12-13": {
+        "label": "Sun, Dec 13, 2026",
+        "movies": [
+          {
+            "movie": "The Tower That Built a City (2026)",
+            "director": "Mark Myers",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644520~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=12/13/2026&"
+          }
+        ]
+      },
+      "2026-12-27": {
+        "label": "Sun, Dec 27, 2026",
+        "movies": [
+          {
+            "movie": "The Mad Dog of Europe (2026)",
+            "director": "Rubika Shah",
+            "showtimes": [
+              "1:00 PM"
+            ],
+            "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&mdy=11/21/2026&"
+          }
+        ]
+      }
+    }
+  }
+}
