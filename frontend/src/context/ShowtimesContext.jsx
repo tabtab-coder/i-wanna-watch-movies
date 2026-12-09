@@ -1,5 +1,7 @@
 import { createContext, useContext, useEffect, useState, useCallback } from 'react'
 
+const API = import.meta.env.VITE_API_URL ?? 'http://localhost:3001'
+
 const ShowtimesContext = createContext(null)
 
 export const ShowtimesProvider = ({ children }) => {
@@ -12,7 +14,7 @@ export const ShowtimesProvider = ({ children }) => {
     setLoading(true)
     setError(null)
     try {
-      const res = await fetch('http://localhost:3001/api/listings')
+      const res = await fetch(`${API}/api/listings`)
       // console.log('[showtimes] response', res.status, res.url)
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       const data = await res.json()

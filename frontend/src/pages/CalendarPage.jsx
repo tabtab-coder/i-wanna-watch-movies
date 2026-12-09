@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { EventCalendar } from '@mui/x-scheduler/event-calendar';
 import TextField from '@mui/material/TextField';
 
+const API = import.meta.env.VITE_API_URL ?? 'http://localhost:3001'
+
 const DEFAULT_RUNTIME_MINUTES = 30
 
 const HEX_TO_PALETTE = {
@@ -27,7 +29,7 @@ export const CalendarPage = () => {
 
     const fetchData = async () => {
       try{
-        const response = await fetch('http://localhost:3001/api/showtimes')
+        const response = await fetch(`${API}/api/showtimes`)
         if (!response.ok) throw new Error(`HTTP error: ${response.status}`)
         const result = await response.json()
         // if (!ignore) 

@@ -1,10 +1,11 @@
 const express = require('express')
 const cors = require('cors');
 const app = express()
+const { PORT } = require('./util/config')
 
 // Allow requests specifically from your frontend port
 app.use(cors({
-  origin: 'http://localhost:5173'
+  origin: process.env.FRONTEND_URL ?? 'http://localhost:5173'
 }));
 
 app.use((req, res, next) => {
@@ -12,7 +13,6 @@ app.use((req, res, next) => {
   res.status(405).json({ error: 'This API is read-only' })
 })
 
-const { PORT } = require('./util/config')
 const { sequelize, connectToDatabase } = require('./util/db')
 
 const theatersRouter = require('./controllers/theaters')
